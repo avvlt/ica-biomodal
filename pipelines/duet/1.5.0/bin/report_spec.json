@@ -1,0 +1,2639 @@
+{
+    "sections": [
+        {
+            "sectionName": "Modified Cytosine Accuracy: Control DNA (Methylated Lambda Phage & Unmethylated pUC19)",
+            "visibility": "both",
+            "fields": [
+                {
+                    "fieldName": "dqs_lambda_percent_mc_at_mc",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Methylated lambda control percent mC called as mC",
+                    "description": "The percentage of mC sites correctly called as mC calculated from a fully methylated lambda control",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_lambda_percent_hmc_at_mc",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Methylated lambda control percent mC called as hmC",
+                    "description": "The percentage of mC sites miscalled hmC calculated from a fully methylated lambda control",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_lambda_percent_c_at_mc",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Methylated lambda control percent mC called as C",
+                    "description": "The percentage of mC sites miscalled C calculated from a fully methylated lambda control",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_lambda_sensitivity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "modC sensitivity on fully methylated lambda control",
+                    "description": "Sensitivity for measuring methylated CpGs calculated from a fully methylated lambda control. The value should be >= 95%",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_lambda_modc_sensitivity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Methylated lambda modC sensitivity ",
+                    "description": "Sensitivity for measuring modC at mC sites calculated from a fully methylated lambda control. modC refers to a call of mC, hmC or undifferentiated modC. The value should be >= 95%",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_puc19_percent_mc_at_c",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Non-methylated pUC19 control percent C called as mC",
+                    "description": "The percentage of C sites miscalled as mC calculated from an unmethylated pUC19 control",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_puc19_percent_hmc_at_c",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Non-methylated pUC19 control percent C called as hmC",
+                    "description": "The percentage of C sites miscalled as hmC calculated from an unmethylated pUC19 control",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_puc19_percent_c_at_c",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Non-methylated pUC19 control percent C called as C",
+                    "description": "The percentage of C sites correctly called as C calculated from an unmethylated pUC19 control",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_puc19_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "modC specificity on fully unmethylated pUC19 control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a fully non-methylated pUC19 control. The value should be >= 99%",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_puc19_modc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Non-methylated pUC19 control modC specificity",
+                    "description": "Specificity for measuring modC at C sites calculated from an unmethylated pUC19 control. modC refers to a call of mC, hmC or undifferentiated modC. The value should be >= 99%",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_lambda_mc_sensitivity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Methylated lambda control mC sensitivity",
+                    "description": "Sensitivity for measuring mC calculated from a fully methylated lambda control. The value should be >= 93%",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_lambda_hmc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Methylated lambda control hmC specificity",
+                    "description": "Specificity for measuring hmC calculated from a fully methylated lambda control",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_puc19_mc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Non-methylated pUC19 mC specificity",
+                    "description": "Specificity for measuring mC calculated from an unmethylated pUC19 control",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_puc19_hmc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Non-methylated pUC19 hmC specificity",
+                    "description": "Specificity for measuring hmC calculated from an unmethylated pUC19 control",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_lambda_other_perc",
+                    "optional": true,
+                    "friendlyName": "Non-C calls at CpG sites on fully methylated lambda control",
+                    "description": "Non-C calls at CpG sites on fully methylated lambda control",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "dqs_puc19_other_perc",
+                    "optional": true,
+                    "friendlyName": "Non-C calls at CpG sites on fully unmethylated pUC19 control",
+                    "description": "Non-C calls at CpG sites on fully unmethylated pUC19 control",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "mbias_mC_weighted_rmsd",
+                    "optional": true,
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "mbias_hmC_weighted_rmsd",
+                    "optional": true,
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "mbias_modC_weighted_rmsd",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_hmc_fp2tp",
+                    "optional": true,
+                    "friendlyName": "hmC false positive:true positive ratio",
+                    "description": "Estimated ratio of false positive hmC calls to true positive hmC calls based on false positive hmC calls from unmethylated pUC19, false positive hmC calls on methylated lambda, and true positive calls on an 80bp synthetic oligo. The calculation is scaled relative to an estimated distribution of C, mC, and hmC in the human genome of 0.44, 0.55, 0.01 respectively.",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "SQ2hmC (Hydroxymethylated Oligo) Control Accuracy",
+            "visibility": "external",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "dqs_ss_sq2hmc_percent_hmc_at_hmc",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Percent hmC called as hmC on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "The percentage of hmC sites correctly called as hmC on an 80bp synthetic oligo with a variety of different C and hmC states at CpGs. The value should be >= 95%",
+                    "visibility": "external"
+                }
+            ]
+        },
+        {
+            "sectionName": "Accuracy metrics for 6 letter mode",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "dqs_sensitivity_mc_short",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_sensitivity_hmc_short",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_specificity_mc_short",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_specificity_hmc_short",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_precision_mc_short",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_precision_hmc_short",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_sensitivity_mc_long",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_sensitivity_hmc_long",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_specificity_mc_long",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_specificity_hmc_long",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_precision_mc_long",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_precision_hmc_long",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "Genetic Accuracy: Control DNA (Lambda Phage)",
+            "visibility": "both",
+            "fields": [
+                {
+                    "fieldName": "gen_acc_long_ctrl_overall_accuracy",
+                    "numFormat": "percent",
+                    "friendlyName": "Genetic accuracy lambda control",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads as a percentage calculated relative to a lambda truth set. The value should be >= 99.9%",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_overall_qscore",
+                    "friendlyName": "Genetic accuracy lambda control Q-score",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads as a q-score calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_a_accuracy",
+                    "numFormat": "percent",
+                    "friendlyName": "Genetic accuracy lambda control A",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of A bases as a percentage calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_c_accuracy",
+                    "numFormat": "percent",
+                    "friendlyName": "Genetic accuracy lambda control C",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of C bases as a percentage calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_g_accuracy",
+                    "numFormat": "percent",
+                    "friendlyName": "Genetic accuracy lambda control G",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of G bases as a percentage calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_t_accuracy",
+                    "numFormat": "percent",
+                    "friendlyName": "Genetic accuracy lambda control T",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of T bases as a percentage calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_a_qscore",
+                    "friendlyName": "Genetic accuracy lambda control Q-score A",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of A bases as a q-score calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_c_qscore",
+                    "friendlyName": "Genetic accuracy lambda control Q-score C",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of C bases as a q-score calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_g_qscore",
+                    "friendlyName": "Genetic accuracy lambda control Q-score G",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of G bases as a q-score calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "gen_acc_long_ctrl_t_qscore",
+                    "friendlyName": "Genetic accuracy lambda control Q-score T",
+                    "description": "The overall genetic accuracy from the lambda-aligned reads  of T bases as a q-score calculated relative to a lambda truth set.",
+                    "visibility": "both"
+                }
+            ]
+        },
+        {
+            "sectionName": "Genetic Accuracy: Genome",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "gen_acc_overall_accuracy",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Genetic Accuracy",
+                    "description": "The overall genetic accuracy from the genome-aligned reads as a percentage calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_overall_qscore",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy Q-score",
+                    "description": "The overall genetic accuracy from the genome-aligned reads as a q-score calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_a_accuracy",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy A",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of A bases as a percentage calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_c_accuracy",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy C",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of C bases as a percentage calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_g_accuracy",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy G",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of G bases as a percentage calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_t_accuracy",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy T",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of T bases as a percentage calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_a_qscore",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy Q-score A",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of A bases as a q-score calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_c_qscore",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy Q-score C",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of C bases as a q-score calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_g_qscore",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy Q-score G",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of G bases as a q-score calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gen_acc_t_qscore",
+                    "optional": true,
+                    "friendlyName": "Genetic accuracy Q-score T",
+                    "description": "The overall genetic accuracy from the genome-aligned reads  of T bases as a q-score calculated relative to an NA12878 truth set.",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "Targeted Metrics",
+            "visibility": "both",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "targeted_pct_selected_bases",
+                    "numFormat": "percent",
+                    "friendlyName": "On-target rate",
+                    "description": "The selected bases, fraction of aligned bases located on or near a baited region.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_fold_80_base_penalty",
+                    "friendlyName": "Fold-80 base penalty",
+                    "description": "The fold over-coverage necessary to raise 80% of bases in sequenced targets to the mean coverage level in those targets.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_at_dropout",
+                    "friendlyName": "Target AT-dropout (%)",
+                    "description": "A measure of how undercovered AT-rich regions are relative to the mean. A 5% dropout implies that 5% of expected AT reads have mapped outside AT-rich regions.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_gc_dropout",
+                    "friendlyName": "Target GC-dropout (%)",
+                    "description": "A measure of how undercovered GC-rich regions are relative to the mean. A 5% dropout implies that 5% of expected GC reads have mapped outside GC-rich regions.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_mean_target_coverage",
+                    "friendlyName": "Mean target coverage",
+                    "description": "Mean coverage across targeted regions.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_median_target_coverage",
+                    "friendlyName": "Median target coverage",
+                    "description": "Median coverage across targeted regions.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_max_target_coverage",
+                    "friendlyName": "Max target coverage",
+                    "description": "Maximum coverage observed across targeted regions.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_zero_cvg_targets_pct",
+                    "friendlyName": "Zero coverage targets",
+                    "description": "The fraction of targets that had no coverage at any base.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_fold_enrichment",
+                    "friendlyName": "Fold enrichment",
+                    "description": "The fold by which the baited region has been amplified above genomic background.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_pct_target_bases_1x",
+                    "numFormat": "percent",
+                    "friendlyName": "Target bases >=1x (%)",
+                    "description": "The percentage of all target bases achieving 1X or greater coverage.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_pct_target_bases_30x",
+                    "numFormat": "percent",
+                    "friendlyName": "Target bases >=30x (%)",
+                    "description": "The percentage of all target bases achieving 30X or greater coverage.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_pct_target_bases_100x",
+                    "numFormat": "percent",
+                    "friendlyName": "Target bases >=100x (%)",
+                    "description": "The percentage of all target bases achieving 100X or greater coverage.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "targeted_pct_target_bases_1000x",
+                    "numFormat": "percent",
+                    "friendlyName": "Target bases >=1000x (%)",
+                    "description": "The percentage of all target bases achieving 1000X or greater coverage.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "frip_Target_Probes_percent",
+                    "friendlyName": "Reads in Target Probes percent",
+                    "description": "Fraction of reads in Target Probes",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "targeted_material_recovery",
+                    "numFormat": "percent",
+                    "friendlyName": "Material recovery",
+                    "description": "Material recovery as a percentage of input DNA quantity.",
+                    "visibility": "internal",
+                    "optional": "true"
+                }
+            ]
+        },
+        {
+            "sectionName": "UMI Metrics for all aligned reads",
+            "visibility": "both",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "umitools_mean_umi_length",
+                    "friendlyName": "Mean UMI length",
+                    "description": "Mean number of bases per UMI",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_pre_dedup_unique_umis",
+                    "friendlyName": "Observed unique UMIs",
+                    "description": "Observed number of distinct UMI sequences",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_post_dedup_unique_umis",
+                    "friendlyName": "Inferred unique UMIs",
+                    "description": "Predicted number of distinct UMI sequences",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_pre_dedup_n_umis",
+                    "friendlyName": "Observed unique UMIs containing N",
+                    "description": "Observed number of distinct UMI sequences containing N",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_post_dedup_n_umis",
+                    "friendlyName": "Inferred unique UMIs containing N",
+                    "description": "Predicted number of distinct UMI sequences containing N",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_inferred_umi_errors",
+                    "friendlyName": "Observed UMI base errors",
+                    "description": "Number of errors estimated by comparing the observed and inferred UMIs",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_pre_umi_duplicate_sets",
+                    "friendlyName": "Sets of duplicates before using UMIs",
+                    "description": "Number of duplicate sets found before taking UMIs into account",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_post_umi_duplicate_sets",
+                    "friendlyName": "Sets of duplicates after using UMIs",
+                    "description": "Number of duplicate sets found after taking UMIs into account",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_mean_inferred_umis_per_pos",
+                    "friendlyName": "Mean number of inferred UMIs per position",
+                    "description": "Mean number of inferred UMIs at a single position",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_max_inferred_umis_at_single_pos",
+                    "friendlyName": "Max inferred UMIs at a single position",
+                    "description": "Maximum number of inferred UMIs at a single position",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_umi_entropy",
+                    "friendlyName": "Observed UMI entropy",
+                    "description": "Entropy (in base 4) of the observed UMI sequences. Indicates the effective number of bases per UMI. UMIs are not distributed uniformly if this is significantly smaller than the mean UMI length",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "umitools_umi_base_quality",
+                    "friendlyName": "UMI base qualities",
+                    "description": "Estimated Phred scaled quality scores of UMIs",
+                    "visibility": "both",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "sectionName": "Fraction of Pipeline Input: Bases",
+            "visibility": "internal",
+            "fields": [
+                {
+                    "fieldName": "fraction_of_pipeline_input_samtstats_aligned_unmapped_bases",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases unmapped",
+                    "description": "The percentage of pipeline input bases unmapped by BWA-MEM",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_discarded_unmapped_bases",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases discarded as unmapped by BWA-MEM",
+                    "description": "The percentage of pipeline input bases discarded as unmapped by BWA-MEM",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bases_mapped_mq0",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases with mapping quality 0",
+                    "description": "The percentage of pipeline input bases aligned with mapping quality 0",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_discarded_below_mapq_thresh_bases",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases discarded below MAPQ threshold",
+                    "description": "The percentage of pipeline input bases discarded below the MAPQ threshold",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bases_mapping_to_ctrls",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases mapping to controls",
+                    "description": "The percentage of pipeline input bases mapping to spiked-in controls",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_bases_mapped_ctrls",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases mapping to controls",
+                    "description": "The percentage of pipeline input bases mapping to spiked-in controls",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_pmkd_genome_unpaired_base_duplicates",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases removed as genome-aligned duplicates",
+                    "description": "The percentage of pipeline input bases removed as genome-aligned duplicates",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_duplicate_bases_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases removed as genome-aligned duplicates",
+                    "description": "The percentage of pipeline input bases removed as genome-aligned duplicates",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_genome_deduplicated_bases_mapping_non_primary_assembly",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases genome-aligned bases mapping to non-primary assembly",
+                    "description": "The percentage of deduplicated genome-aligned bases discarded due to mapping to non-primary assembly",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_discarded_non_primary_assembly_bases",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases genome-aligned bases mapping to non-primary assembly",
+                    "description": "The percentage of deduplicated genome-aligned bases discarded due to mapping to non-primary assembly",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_mapped_bases_cigar_decoy",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases aligned to non primary assembly contigs",
+                    "description": "The percentage of deduplicated genome-aligned bases mapping to non-primary assembly contigs",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_samtstats_genome_softclip_removed_bases",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases genome-aligned bases removed as soft-clipped",
+                    "description": "The percentage of deduplicated primary genome assembly aligned bases removed during soft-clipping",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_soft_clipped_bases_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases aligned to genome primary assembly soft-clipped",
+                    "description": "The percentage of deduplicated primary genome assembly aligned bases removed during soft-clipping",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_softclipped_bases_all",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases soft-clipped (genome and controls)",
+                    "description": "The percentage of deduplicated bases removed as soft clipped ",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_samtstats_genome_bases_mapped_cigar_dedup",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases genome primary assembly aligned bases",
+                    "description": "The percentage of deduplicated primary genome assembly aligned bases, not including soft-clipped bases",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_mapped_bases_cigar_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases aligned to genome primary assembly",
+                    "description": "The percentage of deduplicated primary genome assembly aligned bases, not including soft-clipped bases",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "sectionName": "Fraction of Pipeline Input: Reads",
+            "visibility": "internal",
+            "fields": [
+                {
+                    "fieldName": "fraction_of_pipeline_input_samtstats_aligned_reads_unmapped",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads unmapped",
+                    "description": "The percentage of pipeline input reads unmapped by BWA-MEM",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_discarded_unmapped_reads",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads discarded as unmapped by BWA-MEM",
+                    "description": "The percentage of pipeline input reads discarded as unmapped by BWA-MEM",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_samtstats_aligned_reads_mq0",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads with mapping quality 0",
+                    "description": "The percentage of pipeline input reads aligned with mapping quality 0",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_discarded_below_mapq_thresh_reads",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads discarded below MAPQ threshold",
+                    "description": "The percentage of pipeline input reads discarded below the MAPQ threshold",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_reads_mapping_to_ctrls",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads mapping to controls",
+                    "description": "The percentage of pipeline input reads mapping to spiked-in controls",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_reads_mapped_ctrls",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads mapping to controls",
+                    "description": "The percentage of pipeline input reads mapping to spiked-in controls",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_pmkd_genome_unpaired_read_duplicates",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads removed as genome-aligned duplicates",
+                    "description": "The percentage of pipeline input reads removed as genome-aligned duplicates",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_duplicate_reads_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads removed as genome-aligned duplicates",
+                    "description": "The percentage of pipeline input reads removed as genome-aligned duplicates",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_genome_deduplicated_reads_mapping_non_primary_assembly",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads genome-aligned reads mapping to non-primary assembly",
+                    "description": "The percentage of deduplicated genome-aligned reads discarded due to mapping to non-primary assembly",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_discarded_non_primary_assembly_reads",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads discarded as mapping to non-primary genome assembly",
+                    "description": "The percentage of deduplicated genome-aligned reads discarded due to mapping to non-primary assembly",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_mapped_reads_decoy",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads aligned to non primarygenome assembly",
+                    "description": "The percentage of deduplicated genome-aligned reads mapping to non-primary assembly contigs",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_samtstats_genome_reads_mapped_dedup",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads genome primary assembly aligned reads",
+                    "description": "The percentage of deduplicated primary genome assembly aligned reads",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_mapped_reads_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input reads aligned to genome primary assembly",
+                    "description": "The percentage of deduplicated primary genome assembly aligned reads",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "sectionName": "Quantification of Modified Cytosines",
+            "visibility": "both",
+            "fields": [
+                {
+                    "fieldName": "modality_summary_cg_chr_m_c",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of C at CpG",
+                    "description": "The rate of observing an unmethylated C for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_cg_MT_c",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of C at CpG",
+                    "description": "The rate of observing an unmethylated C for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_cg_chr_m_modc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of modC at CpG",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_cg_MT_modc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of modC at CpG",
+                    "description": "The rate of observing a modified C (5mC or 5hmC) for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_cg_chr_m_mc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of mC at CpG",
+                    "description": "The rate of observing 5mC for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_cg_MT_mc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of mC at CpG",
+                    "description": "The rate of observing 5mC for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_cg_chr_m_hmc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of hmC at CpG",
+                    "description": "The rate of observing 5hmC for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_cg_MT_hmc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of hmC at CpG",
+                    "description": "The rate of observing 5hmC for C calls at CpG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_cg_autosomes_c",
+                    "friendlyName": "Autosomal chromosomes rate of C at CpG",
+                    "description": "The rate of observing an unmethylated C for C calls at autosomal CpG sites",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_cg_autosomes_modc",
+                    "friendlyName": "Autosomal chromosomes rate of modC at CpG",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at autosomal CpG sites",
+                    "optional": true,
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_cg_autosomes_mc",
+                    "optional": true,
+                    "friendlyName": "Autosomal chromosomes rate of mC at CpG",
+                    "description": "The rate of observing an mC for C calls at autosomal CpG sites",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_cg_autosomes_hmc",
+                    "optional": true,
+                    "friendlyName": "Autosomal chromosomes rate of hmC at CpG",
+                    "description": "The rate of observing a hmC for C calls at autosomal CpG sites",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chg_chr_m_c",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of C at CHG",
+                    "description": "The rate of observing an unmethylated C for C calls at CHG sites in the mitochondrial genome",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chg_MT_c",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of C at CHG",
+                    "description": "The rate of observing an unmethylated C for C calls at CHG sites in the mitochondrial genome",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chg_chr_m_modc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of modC at CHG",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at CHG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_chg_MT_modc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of modC at CHG",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at CHG sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_chg_autosomes_c",
+                    "optional": true,
+                    "friendlyName": "Autosomal chromosomes rate of C at CHG",
+                    "description": "The rate of observing an unmethylated C for C calls at autosomal CHG sites",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chg_autosomes_modc",
+                    "optional": true,
+                    "friendlyName": "Autosomal chromosomes rate of modC at CHG",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at autosomal CHG sites",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chh_chr_m_c",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of C at CHH",
+                    "description": "The rate of observing an unmethylated C for C calls at CHH sites in the mitochondrial genome",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chh_MT_c",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial genome rate of C at CHH",
+                    "description": "The rate of observing an unmethylated C for C calls at CHH sites in the mitochondrial genome",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chh_chr_m_modc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial chromosome rate of modC at CHH",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at CHH sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_chh_MT_modc",
+                    "optional": true,
+                    "friendlyName": "Mitochondrial chromosome rate of modC at CHH",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at CHH sites in the mitochondrial genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "modality_summary_chh_autosomes_c",
+                    "optional": true,
+                    "friendlyName": "Autosomal chromosomes rate of C at CHH",
+                    "description": "The rate of observing an unmethylated C for C calls at autosomal CHH sites",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "modality_summary_chh_autosomes_modc",
+                    "optional": true,
+                    "friendlyName": "Autosomal chromosomes rate of modC at CHH",
+                    "description": "The rate of observing a modified C (mC or hmC) for C calls at autosomal CHH sites",
+                    "visibility": "both"
+                }
+            ]
+        },
+        {
+            "sectionName": "Genome hmC false positive rate",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "lambda_mc_to_hmc_rate",
+                    "friendlyName": "mC to hmC Miscall Rate (Lambda Control)",
+                    "description": "The rate at which hmC is called on 100% mC lambda spiked-in control",
+                    "visibility": "internal",
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "expected_genome_fp_hmc_rate",
+                    "friendlyName": "Predicted rate of false positive hmC in Genome",
+                    "description": "The predicted rate of false positive hmC detections in the genome. This is calculated using the mC to hmC miscall rate (from the lambda control) and the observed mC levels in the genome",
+                    "visibility": "internal",
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "expected_genome_hmc_fp_prop",
+                    "friendlyName": "Proportion of False Positive hmC in Genome",
+                    "description": "Estimated proportion of hmC calls in the genome that are predicted false positives, calculated from the expected false positive hmC rate",
+                    "visibility": "internal",
+                    "numFormat": "percent"
+                }
+            ]
+        },
+        {
+            "sectionName": "Allele-specific methylation",
+            "visibility": "both",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "asm_pass_modc_count",
+                    "optional": true,
+                    "friendlyName": "modC sites passing filters",
+                    "description": "Number of ASM sites passing all filters (modC)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_low_meth_diff_modc_count",
+                    "optional": true,
+                    "friendlyName": "modC sites with low methylation difference",
+                    "description": "Number of ASM sites that had low difference in methylation status of the 2 alleles (modC)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_pass_mc_count",
+                    "optional": true,
+                    "friendlyName": "mC sites passing filters",
+                    "description": "Number of ASM sites passing all filters (mC)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_low_meth_diff_mc_count",
+                    "optional": true,
+                    "friendlyName": "mC sites with low methylation difference",
+                    "description": "Number of ASM sites that had low difference in methylation status of the 2 alleles (mC)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_pass_hmc_count",
+                    "optional": true,
+                    "friendlyName": "hmC sites passing filters",
+                    "description": "Number of ASM sites passing all filters (hmC)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_low_meth_diff_hmc_count",
+                    "optional": true,
+                    "friendlyName": "hmC sites with low methylation difference",
+                    "description": "Number of ASM sites that had low difference in methylation status of the 2 alleles (hmC)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_low_cpg_coverage_al1_al2_count",
+                    "optional": true,
+                    "friendlyName": "Sites with low CpG coverage at both alleles",
+                    "description": "Number of ASM sites that had low CpG coverage",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_low_cpg_coverage_al1_count",
+                    "optional": true,
+                    "friendlyName": "Sites with low CpG coverage at allele 1",
+                    "description": "Number of ASM sites that had low CpG coverage at allele 1",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_low_cpg_coverage_al2_count",
+                    "optional": true,
+                    "friendlyName": "Sites with low CpG coverage at allele 2",
+                    "description": "Number of ASM sites that had low CpG coverage at allele 2",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_no_cpg_reads_count",
+                    "optional": true,
+                    "friendlyName": "Sites with no CpG coverage at both alleles",
+                    "description": "Number of ASM sites that had no CpG coverage at both allele",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_no_cpg_coverage_al1_count",
+                    "optional": true,
+                    "friendlyName": "Sites with no CpG coverage at allele 1",
+                    "description": "Number of ASM sites that had no CpG coverage at allele 1",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_no_cpg_coverage_al2_count",
+                    "optional": true,
+                    "friendlyName": "Sites with no CpG coverage at allele 2",
+                    "description": "Number of ASM sites that had no CpG coverage at allele 2",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "asm_no_reads_count",
+                    "optional": true,
+                    "friendlyName": "Sites with no reads",
+                    "description": "Number of ASM sites that had no reads",
+                    "visibility": "both"
+                }
+            ]
+        },
+        {
+            "sectionName": "Alignment",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "bamlet_total_reads_mapped_primary",
+                    "friendlyName": "Primary reads in aligned BAM (excluding unmapped)",
+                    "description": "The total number of reads in the aligned BAM file, including reads aligning to the reference genome, reads aligning to the spike-in controls, and unmapped reads, excluding supplementary alignments",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_discarded_non_primary_alignment_reads",
+                    "friendlyName": "Supplementary reads discarded",
+                    "description": "The total number of secondary or supplementary reads discarded (reads only counted if flags included in bamlet filters)",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_discarded_unmapped_reads",
+                    "friendlyName": "Unmapped reads discarded",
+                    "description": "The total number of discarded having not mapped to reference genome or spike-in controls",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_discarded_blacklisted_reads",
+                    "friendlyName": "Blacklist reads discarded",
+                    "description": "The total number of reads discarded as mapping to blacklisted regions",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_discarded_below_mapq_thresh_reads",
+                    "friendlyName": "Reads discarded below MAPQ threshold",
+                    "description": "The total number of reads discarded because they have a mapping quality below the threshold",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_discarded_non_primary_assembly_reads",
+                    "friendlyName": "Non-primary assembly reads discarded",
+                    "description": "The total number of reads discarded, as mapping genome contigs which are not present in teh primary assembly",
+                    "visibility": "internal",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "sectionName": "Genome Deduplication & Coverage",
+            "visibility": "both",
+            "fields": [
+                {
+                    "fieldName": "preseq_pop_e6",
+                    "optional": true,
+                    "friendlyName": "Estimate of library diversity (millions of unique molecules)",
+                    "description": "Calculated by preseq using the bound pop (population) method, this metric is calculated from the pre-dedup genome-aligned BAM file and is an estimate of the total number of unique molecules in the sample (measured in millions of unique molecules - hence e6) which might be recoverable with deeper sequencing",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "pmkd_genome_unpaired_reads_examined",
+                    "friendlyName": "Genome-mapped reads",
+                    "description": "The total number of genome-aligned reads",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_inc_duplicates_reads_genome",
+                    "friendlyName": "Genome-mapped reads (including duplicates)",
+                    "description": "The total number of genome-aligned reads including duplicates",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_decoy_reads_inc_dups",
+                    "friendlyName": "Genome non-primary assembly reads (including duplicates)",
+                    "description": "The total number of reads mapping to non-primary assembly contigs including duplicates",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_contig_base_proportion_chrM",
+                    "optional": true,
+                    "friendlyName": "Percentage of bases mapping to chrM",
+                    "description": "Proportion of bases in primary alignments mapping to mitochondria (exluding supplemental alignments, including MAPQ0, duplicates and reads mapping to spiked-in controls",
+                    "visibility": "internal",
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "bamlet_contig_base_proportion_ecoli",
+                    "optional": true,
+                    "friendlyName": "Percentage of bases mapping to E. coli",
+                    "description": "Proportion of bases in primary alignments mapping to E. coli (exluding supplemental alignments, including MAPQ0, duplicates and reads mapping to spiked-in controls",
+                    "visibility": "internal",
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "bamlet_contig_read_counts_chrM",
+                    "optional": true,
+                    "friendlyName": "Number of reads mapping to chrM",
+                    "description": "Number of reads mapping to mitochondria chromosome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_contig_read_counts_ecoli",
+                    "optional": true,
+                    "friendlyName": "Number of reads mapping to E. coli",
+                    "description": "Number of reads mapping to E. coli genome",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_contig_read_proportion_chrM",
+                    "optional": true,
+                    "friendlyName": "Percentage of reads mapping to chrM",
+                    "description": "Proportion of reads in primary alignments mapping to mitochondria (exluding supplemental alignments, including MAPQ0, duplicates and reads mapping to spiked-in controls",
+                    "visibility": "internal",
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "bamlet_contig_read_proportion_ecoli",
+                    "optional": true,
+                    "friendlyName": "Percentage of reads mapping to E. coli",
+                    "description": "Proportion of reads in primary alignments mapping to E. coli (exluding supplemental alignments, including MAPQ0, duplicates and reads mapping to spiked-in controls",
+                    "visibility": "internal",
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_pmkd_genome_unpaired_reads_examined",
+                    "numFormat": "percent",
+                    "friendlyName": "Initial input reads fraction aligning to the genome",
+                    "description": "The fraction of the total input read pairs in the initial input FASTQ files that have been successfully resolved and aligned to the genome as primary alignments",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "pmkd_genome_unpaired_read_duplicates",
+                    "friendlyName": "Genome-mapped read duplicates",
+                    "description": "The number of resolved genome-aligned reads identified and removed as potential duplicates",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_duplicate_reads_genome",
+                    "friendlyName": "Genome-mapped read duplicates",
+                    "description": "The number of resolved genome-aligned reads identified and removed as potential duplicates",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_prop_duplicated_reads_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Genome-mapped duplication rate",
+                    "description": "The duplication rate in the genome-aligned reads",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "pmkd_genome_unpaired_fraction_duplication_rate",
+                    "numFormat": "percent",
+                    "friendlyName": "Duplication rate in genome-mapped reads",
+                    "description": "The duplication rate in the genome-aligned reads",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "pmkd_genome_deduplicated_reads_unpaired_fraction",
+                    "friendlyName": "Genome mapped deduplicated reads",
+                    "description": "The number of resolved genome-aligned reads remaining after deduplication",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_mapped_reads_genome",
+                    "friendlyName": "Genome deduplicated reads",
+                    "description": "The total number of reads in the deduplicated genome primary assembly-aligned BAM file",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_mapped_bases_cigar_genome",
+                    "friendlyName": "Genome deduplicated bases",
+                    "description": "The total number of bases in the deduplicated genome primary assembly-aligned BAM file",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_samtstats_genome_reads_mapped_dedup",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Initial input reads fraction aligning to the genome primary assesmbly after deduplication",
+                    "description": "The fraction of the total input read pairs in the initial input FASTQ files that have been successfully resolved and aligned to the genome primary assembly as primary alignments and which remains after the removal of duplicates",
+                    "visibility": "external"
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bamlet_mapped_bases_cigar_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Percent of input bases aligned to genome primary assembly",
+                    "description": "The percentage of deduplicated primary genome assembly aligned bases, not including soft-clipped bases",
+                    "visibility": "external",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bases_mapping_to_genome_dedup",
+                    "friendlyName": "Bases mapping to genome primary assembly after deduplication",
+                    "description": "The total number of bases in the deduplicated genome primary assembly-aligned BAM file",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_bases_mapping_to_genome_dedup",
+                    "numFormat": "percent",
+                    "friendlyName": "Initial input bases fraction aligning to the genome primary assembly after deduplication",
+                    "description": "The fraction of the total input base-pairs in the initial input FASTQ files that have been successfully resolved and aligned to the genome primary assembly as primary alignments and which remains after the removal of duplicates",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_mean_read_length_genome",
+                    "friendlyName": "Genome reads mean length",
+                    "description": "The average number of bases in trimmed, resolved, genome-aligned, deduplicated reads, including soft-clipped bases",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_mean_mapped_length_genome",
+                    "friendlyName": "Genome mean mapped bases per read",
+                    "description": "The average number of bases in trimmed, resolved, genome aligned and deduplicated reads, excluding soft-clipped bases",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_mean_phred_genome",
+                    "friendlyName": "Genome reads mean quality",
+                    "description": "The average quality of trimmed, resolved, genome-aligned, deduplicated reads (excluding soft-clipped bases)",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_prop_over_phred30_genome",
+                    "numFormat": "percent",
+                    "friendlyName": "Genome mapped bases proportion over Q30",
+                    "description": "The proportion of bases in trimmed, resolved, genome-aligned, deduplicated reads with a quality score of 30 or greater",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_mean_mapq_genome",
+                    "friendlyName": "Genome mean MAPQ",
+                    "description": "The average mapping quality of trimmed, resolved, genome-aligned, deduplicated reads",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "fngr_auc",
+                    "optional": true,
+                    "friendlyName": "Cumulative coverage plot AUC",
+                    "description": "Calculated by deeptools plotfingerprint, the area under the curve on a cumulative read coverage plot; if all regions of the genome had identical coverage, this would take the maximum possible value of 0.5",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "fngr_elbow_point",
+                    "optional": true,
+                    "friendlyName": "Cumulative coverage plot elbow point",
+                    "description": "Calculated by deeptools plotfingerprint, the elbow point on a cumulative read coverage plot - i.e. the point on the x-axis where the cumulative read coverage is furthest from the diagonal line associated with a theoretically-perfect example of totally even coverage; lower values represent less bias in coverage",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "fngr_x_intercept",
+                    "optional": true,
+                    "friendlyName": "Cumulative coverage plot x intercept",
+                    "description": "Calculated by deeptools plotfingerprint, the x intercept on a cumulative read coverage plot; this approximates the proportion of the genome with no coverage",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "gcbias_global_error",
+                    "friendlyName": "GC bias global error",
+                    "description": "A measure of GC bias. Lower values indicate less bias towards or away from GC-rich regions. The metric is not directional, so a high value could be associated with bias towards or away from GC-rich regions\nA value <= 20 is considered acceptable, <=10 is considered good.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "qlmap_mean_cov_incl_ns",
+                    "friendlyName": "Mean coverage including Ns",
+                    "description": "The mean genome-wide coverage (including Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "qlmap_mean_cov_excl_ns",
+                    "friendlyName": "Mean coverage excluding Ns",
+                    "description": "The mean genome-wide coverage (excluding Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "qlmap_genome_coverage_at_mean_cov",
+                    "friendlyName": "Genome covered at mean coverage",
+                    "description": "Proportion of the genome covered with a depth at least as great as the mean genome-wide coverage (including Ns)",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "qlmap_genome_coverage_at_half_mean_cov",
+                    "friendlyName": "Genome covered at half mean coverage",
+                    "description": "Proportion of the genome covered with a depth at least as great as half the mean genome-wide coverage (including Ns)",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "qlmap_emd",
+                    "friendlyName": "Coverage distribution Earth Movers Distance",
+                    "description": "The 'Earth Movers Distance' is a metric measuring the difference between the observed coverage distribution and an ideal coverage distribution (including Ns)",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "qlmap_perc_cov_0000",
+                    "friendlyName": "Genome percentage no coverage",
+                    "description": "Percentage of the genome with no coverage (including Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "bamlet_genome_prop_uncovered",
+                    "friendlyName": "Genome bins with no coverage (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome with no coverage",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "qlmap_perc_cov_0001",
+                    "friendlyName": "Genome percentage 1x",
+                    "description": "Percentage of the genome covered at 1X or above (including Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_0.1x",
+                    "friendlyName": "Genome coverage bins over 0.1x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 1X or above",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_1x",
+                    "friendlyName": "Genome coverage bins over 1x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 1X or above",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "qlmap_perc_cov_0002",
+                    "friendlyName": "Genome percentage 2x",
+                    "description": "Percentage of the genome covered at 2X or above (including Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_2x",
+                    "friendlyName": "Genome coverage bins over 2x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 2X or above",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "qlmap_perc_cov_0005",
+                    "friendlyName": "Genome percentage 5x",
+                    "description": "Percentage of the genome covered at 5X or above (including Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_5x",
+                    "friendlyName": "Genome coverage bins over 5x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 5X or above",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "qlmap_perc_cov_0010",
+                    "friendlyName": "Genome percentage 10x",
+                    "description": "Percentage of the genome covered at 10X or above (including Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_10x",
+                    "friendlyName": "Genome coverage bins over 10x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 10X or above",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_15x",
+                    "friendlyName": "Genome coverage bins over 15x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 15X or above",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_20x",
+                    "friendlyName": "Genome coverage bins over 20x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 20X or above (including Ns)",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "qlmap_perc_cov_0025",
+                    "friendlyName": "Genome percentage 25x",
+                    "description": "Percentage of the genome covered at 25X or above",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "qlmap_perc_cov_0030",
+                    "friendlyName": "Genome percentage 30x",
+                    "description": "Percentage of the genome covered at 30X or above (including Ns)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "bamlet_genome_coverage_prop_30x",
+                    "friendlyName": "Genome coverage bins over 30x (ONE-STEP-BAMLET)",
+                    "description": "Percentage of the genome covered at 30X or above",
+                    "visibility": "internal",
+                    "optional": true,
+                    "numFormat": "percent"
+                },
+                {
+                    "fieldName": "cpg_mean_cov",
+                    "friendlyName": "CpG mean coverage",
+                    "description": "The mean coverage at CpG sites (stranded, excluding Ns)",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "cpg_cov_to_gw_cov_incl_ns",
+                    "friendlyName": "CpG to genome-wide coverage ratio (including Ns)",
+                    "description": "Ratio of mean coverage at CpGs to mean coverage genome-wide (including Ns). Because CpGs are stranded, a 'perfect' value for the metric would be 0.5. Values > 0.5 indicate bias towards CpG; values < 0.5 indicate bias away from CpGs",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "cpg_cov_to_gw_cov_excl_ns",
+                    "friendlyName": "CpG to genome-wide coverage ratio (excluding Ns)",
+                    "description": "Ratio of mean coverage at CpGs to mean coverage genome-wide (excluding Ns). Because CpGs are stranded, a 'perfect' value for the metric would be 0.5. Values > 0.5 indicate bias towards CpG; values < 0.5 indicate bias away from CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "tss_coverage_bias_ratio",
+                    "optional": true,
+                    "friendlyName": "TSS to non-TSS coverage ratio",
+                    "description": "Ratio of mean coverage near transcription start sites (TSS regions) to mean coverage at regions not near transcription start sites. A 'perfect' value for the metric would be 1.0. Values > 1.0 indicate bias towards TSS regions; values < 1.0 indicate bias away from TSS regions",
+                    "visibility": "both"
+                }
+            ]
+        },
+        {
+            "sectionName": "Variant Calling",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "germline_non_difficult_snv_recall_all",
+                    "friendlyName": "Germline SNV recall (non-difficult regions)",
+                    "description": "The recall of germline SNVs in non-difficult regions",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_non_difficult_snv_recall_ge_10x",
+                    "friendlyName": "Germline SNV recall (non-difficult regions, depth >= 10x)",
+                    "description": "The recall of germline SNVs in non-difficult regions with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_difficult_snv_recall_all",
+                    "friendlyName": "Germline SNV recall (difficult regions)",
+                    "description": "The recall of germline SNVs in difficult regions",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_difficult_snv_recall_ge_10x",
+                    "friendlyName": "Germline SNV recall (difficult regions, depth >= 10x)",
+                    "description": "The recall of germline SNVs in difficult regions with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_non_difficult_indel_recall_all",
+                    "friendlyName": "Germline indel recall (non-difficult regions)",
+                    "description": "The recall of germline indels in non-difficult regions",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_non_difficult_indel_recall_ge_10x",
+                    "friendlyName": "Germline indel recall (non-difficult regions, depth >= 10x)",
+                    "description": "The recall of germline indels in non-difficult regions with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_difficult_indel_recall_all",
+                    "friendlyName": "Germline indel recall (difficult regions)",
+                    "description": "The recall of germline indels in difficult regions",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_difficult_indel_recall_ge_10x",
+                    "friendlyName": "Germline indel recall (difficult regions, depth >= 10x)",
+                    "description": "The recall of germline indels in difficult regions with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_long_insertion_recall_all",
+                    "friendlyName": "Germline long insertion recall",
+                    "description": "The recall of germline long insertions (>=10bp)",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_long_insertion_recall_ge_10x",
+                    "friendlyName": "Germline long insertion recall (depth >= 10x)",
+                    "description": "The recall of germline long insertions (>=10bp) with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_long_deletion_recall_all",
+                    "friendlyName": "Germline long deletion recall",
+                    "description": "The recall of germline long deletions (>=10bp)",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_long_deletion_recall_ge_10x",
+                    "friendlyName": "Germline long deletion recall (depth >= 10x)",
+                    "description": "The recall of germline long deletions (>=10bp) with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_homopolymer_recall_all",
+                    "friendlyName": "Germline homopolymer recall",
+                    "description": "The recall of germline homopolymers",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_homopolymer_recall_ge_10x",
+                    "friendlyName": "Germline homopolymer recall (depth >= 10x)",
+                    "description": "The recall of germline homopolymers with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_tandem_recall_all",
+                    "friendlyName": "Germline tandem repeat recall",
+                    "description": "The recall of germline tandem repeats",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "germline_tandem_recall_ge_10x",
+                    "friendlyName": "Germline tandem repeat recall (depth >= 10x)",
+                    "description": "The recall of germline tandem repeats with a depth of at least 10x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_recall_all",
+                    "friendlyName": "Somatic variant recall",
+                    "description": "The recall of all somatic variants, all classes of variant are included, not filtering for coverage. In targeted mode, this is filtered for overlap with the targeted bait regions",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_mean_vaf_all",
+                    "friendlyName": "Somatic variant mean VAF",
+                    "description": "The mean variant allele frequency of all identified somatic variants",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_recall_ge_100x",
+                    "friendlyName": "Somatic variant recall (depth >= 100x)",
+                    "description": "The recall of all somatic variants with a depth of at least 100x, all classes of variant are included.",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_recall_ge_200x",
+                    "friendlyName": "Somatic variant recall (depth >= 200x)",
+                    "description": "The recall of all somatic variants with a depth of at least 200x, all classes of variant are included.",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_recall_ge_300x",
+                    "friendlyName": "Somatic variant recall (depth >= 300x)",
+                    "description": "The recall of all somatic variants with a depth of at least 300x, all classes of variant are included.",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_snv_recall_ge_100x",
+                    "friendlyName": "Somatic SNV recall (depth >= 100x)",
+                    "description": "The recall of somatic SNVs with a depth of at least 100x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_snv_recall_ge_300x",
+                    "friendlyName": "Somatic SNV recall (depth >= 300x)",
+                    "description": "The recall of somatic SNVs with a depth of at least 300x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_insertion_recall_ge_100x",
+                    "friendlyName": "Somatic short insertion recall (depth >= 100x)",
+                    "description": "The recall of somatic short insertions (<10bp) with a depth of at least 100x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_insertion_recall_ge_300x",
+                    "friendlyName": "Somatic short insertion recall (depth >= 300x)",
+                    "description": "The recall of somatic short insertions (<10bp) with a depth of at least 300x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_deletion_recall_ge_100x",
+                    "friendlyName": "Somatic short deletion recall (depth >= 100x)",
+                    "description": "The recall of somatic short deletion (<10bp) with a depth of at least 100x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_deletion_recall_ge_300x",
+                    "friendlyName": "Somatic short deletion recall (depth >= 300x)",
+                    "description": "The recall of somatic short deletion (<10bp) with a depth of at least 300x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_snv_pileup_recall_all",
+                    "friendlyName": "Somatic SNV recall (pileup)",
+                    "description": "The recall of somatic SNVs using pileup approach where a single observation of a variant is sufficient to call it",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_snv_pileup_mean_vaf_all",
+                    "friendlyName": "Somatic SNV mean VAF (pileup)",
+                    "description": "The mean variant allele frequency of all identified somatic SNVs using pileup approach where a single observation of a variant is sufficient to call it",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_snv_pileup_recall_ge_100x",
+                    "friendlyName": "Somatic SNV recall (pileup, depth >= 100x)",
+                    "description": "The recall of somatic SNVs using pileup approach where a single observation of a variant is sufficient to call it, with a depth of at least 100x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_snv_pileup_recall_ge_300x",
+                    "friendlyName": "Somatic SNV recall (pileup, depth >= 300x)",
+                    "description": "The recall of somatic SNVs using pileup approach where a single observation of a variant is sufficient to call it, with a depth of at least 300x",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_non_truth_set_alt_frac_all",
+                    "friendlyName": "Somatic non-truth set ALT allele fraction (pileup)",
+                    "description": "The mean ALT allele fraction of all identified somatic variants not in the truth set using pileup approach (a single observation of a variant is sufficient to call)",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "somatic_non_truth_set_prop_w_alt_all",
+                    "friendlyName": "Somatic non-truth set proportion with ALT allele (pileup)",
+                    "description": "The proportion of sites which have an ALT allele using pileup approach (a single observation of a variant is sufficient to call)",
+                    "visibility": "internal",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "sectionName": "Short Control DNA (Oligos): Coverage",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "bamlet_mapped_reads_short_ctrl",
+                    "optional": true,
+                    "friendlyName": "Short oligo control mapped reads",
+                    "description": "The number of resolved reads aligning to the short oligo controls (80bp and 166bp synthetic controls)",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_coverage_short_ctrl",
+                    "optional": true,
+                    "friendlyName": "Short oligo control mean coverage",
+                    "description": "Mean coverage of the short oligo controls",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_read_length_short_ctrl",
+                    "optional": true,
+                    "friendlyName": "Short oligo control mean read length",
+                    "description": "The average length of trimmed, resolved reads aligning to the short oligo controls, including soft-clipped bases",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_mapped_length_short_ctrl",
+                    "optional": true,
+                    "friendlyName": "Short oligo control mean mapped bases per read",
+                    "description": "The average number of bases in trimmed, resolved reads aligning to the short oligo controls, excluding soft-clipped bases",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_phred_short_ctrl",
+                    "optional": true,
+                    "friendlyName": "Short oligo control mean quality",
+                    "description": "The average quality of trimmed, resolved reads aligning to the short oligo controls",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_prop_over_phred30_short_ctrl",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Short oligo control proportion over Q30",
+                    "description": "The proportion of bases in trimmed, resolved reads aligning to the short oligo controls with a quality score of 30 or greater",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_mapq_short_ctrl",
+                    "optional": true,
+                    "friendlyName": "Short oligo control mean MAPQ",
+                    "description": "The average mapping quality of trimmed, resolved reads aligning to the short oligo controls",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "Control DNAs (pUC19 & Lambda Phage): Coverage",
+            "visibility": "internal",
+            "fields": [
+                {
+                    "fieldName": "bamlet_mapped_reads_long_ctrl_lambda",
+                    "optional": true,
+                    "friendlyName": "Lambda mapped reads (before downsampling)",
+                    "description": "The number of resolved reads aligning to the methylated lambda before downsampling or deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_coverage_long_ctrl_lambda",
+                    "optional": true,
+                    "friendlyName": "Lambda mean coverage (before downsampling)",
+                    "description": "Mean coverage of methylated lambda control prior to downsampling and deduplication.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mapped_reads_long_ctrl_pUC19",
+                    "optional": true,
+                    "friendlyName": "pUC19 mapped reads (before downsampling)",
+                    "description": "The number of resolved reads aligning to the unmethylated pUC19 before downsampling or deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_coverage_long_ctrl_pUC19",
+                    "optional": true,
+                    "friendlyName": "pUC19 mean coverage (before downsampling)",
+                    "description": "Mean coverage of unmethylated pUC19 control prior to downsampling and deduplication.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_prop_duplicated_reads_long_ctrl_downsampled",
+                    "numFormat": "percent",
+                    "friendlyName": "Duplication rate in downsampled long-control reads",
+                    "description": "Combined duplication rate in pUC19 and lambda mapped reads after downsampling",
+                    "visibility": "both",
+                    "optional": true
+                },
+                {
+                    "fieldName": "bamlet_mapped_reads_long_ctrl_lambda_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "Lambda mapped reads (after downsampling and dedup)",
+                    "description": "The number of resolved reads aligning to the methylated lambda after downsampling or deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_coverage_long_ctrl_lambda_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "Lambda mean coverage (after downsampling and dedup)",
+                    "description": "Mean coverage of methylated lambda control after downsampling and deduplication.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mapped_reads_long_ctrl_pUC19_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "pUC19 mapped reads (after downsampling and dedup)",
+                    "description": "The number of resolved reads aligning to the unmethylated pUC19 after downsampling or deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_coverage_long_ctrl_pUC19_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "pUC19 mean coverage (after downsampling and dedup)",
+                    "description": "Mean coverage of unmethylated pUC19 control after downsampling and deduplication.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_phred_long_ctrl_lambda_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "Lambda mean quality",
+                    "description": "The average quality of trimmed, resolved reads aligning to the methylated lambda control after downsampling and deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_phred_long_ctrl_pUC19_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "pUC19 mean quality",
+                    "description": "The average quality of trimmed, resolved reads aligning to the unmethylated pUC19 control after downsampling and deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_prop_over_phred30_long_ctrl_lambda_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "Lambda mapped bases proportion over Q30",
+                    "description": "The proportion of bases in trimmed, resolved reads aligning to the methylated lambda control after downsampling and deduplication with a quality score of 30 or greater",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_prop_over_phred30_long_ctrl_pUC19_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "pUC19 mapped bases proportion over Q30",
+                    "description": "The proportion of bases in trimmed, resolved reads aligning to the unmethylated pUC19 control after downsampling and deduplication with a quality score of 30 or greater",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_mapq_long_ctrl_lambda_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "Lambda mean MAPQ",
+                    "description": "The average mapping quality of trimmed, resolved reads aligning to the methylated lambda control after downsampling and deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_mapq_long_ctrl_pUC19_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "pUC19 mean MAPQ",
+                    "description": "The average mapping quality of trimmed, resolved reads aligning to the unmethylated pUC19 control after downsampling and deduplication",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_read_length_long_ctrl_lambda_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "Lambda mean read length",
+                    "description": "The average length of trimmed, resolved reads aligning to the methylated lambda control after downsampling and deduplication, including soft-clipped bases",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_read_length_long_ctrl_pUC19_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "pUC19 mean read length",
+                    "description": "The average length of trimmed, resolved reads aligning to the unmethylated pUC19 control after downsampling and deduplication, including soft-clipped bases",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_mapped_length_long_ctrl_lambda_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "Lambda mean mapped bases per read",
+                    "description": "The average number of bases in trimmed, resolved reads aligning to the methylated lambda control after downsampling and deduplication, excluding soft-clipped bases",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "bamlet_mean_mapped_length_long_ctrl_pUC19_downsampled_deduped",
+                    "optional": true,
+                    "friendlyName": "pUC19 mean mapped bases per read",
+                    "description": "The average number of bases in trimmed, resolved reads aligning to the unmethylated pUC19 control after downsampling and deduplication, excluding soft-clipped bases",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "pmkd_ctrls_long_unpaired_reads_examined",
+                    "friendlyName": "Lambda and pUC19 controls mapped reads",
+                    "description": "The number of resolved reads aligning to the methylated lambda or unmethylated pUC19 controls after initial downsampling",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "pmkd_ctrls_long_unpaired_read_duplicates",
+                    "friendlyName": "Lambda and pUC19 controls mapped read duplicates",
+                    "description": "The number of resolved reads aligning to the methylated lambda or unmethylated pUC19 controls identified and removed as potential duplicates after initial downsampling",
+                    "visibility": "internal",
+                    "optional": true
+                },
+                {
+                    "fieldName": "pmkd_ctrls_long_unpaired_fraction_duplication_rate",
+                    "numFormat": "percent",
+                    "friendlyName": "Duplication rate in Lambda and pUC19 controls mapped reads",
+                    "description": "The duplication rate in reads aligning to the methylated lambda or unmethylated pUC19 controls identified and removed as potential duplicates after initial downsampling",
+                    "visibility": "internal",
+                    "optional": true
+                }
+            ]
+        },
+        {
+            "sectionName": "SQC (Unmodified Oligo) Control Accuracy",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "dqs_ss_sqc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "modC specificity on 80bp SQC unmethylated short control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a 80bp synthetic oligo with no mC or hmC",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sqc_mc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "mC specificity on 80bp SQC unmethylated short control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a 80bp synthetic oligo with no mC",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sqc_hmc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "hmC specificity on 80bp SQC unmethylated short control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a 80bp synthetic oligo with no hmC",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "SQ4mC (Methylated Oligo) Control Accuracy",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "dqs_ss_sq4mc_sensitivity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "modC sensitivity on 80bp SQ4mC mixed C/mC short control",
+                    "description": "Sensitivity for measuring methylated CpGs calculated from an 80bp synthetic oligo with a variety of different C and mC states",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq4mc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "modC specificity on 80bp SQ4mC mixed C/mC short control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a 80bp synthetic oligo with a variety of different C and mC states",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq4mc_mc_sensitivity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "mC sensitivity on 80bp SQ4mC mixed C/mC short control",
+                    "description": "Sensitivity for measuring methylated CpGs calculated from an 80bp synthetic oligo with a variety of different C and mC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq4mc_mc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "mC specificity on 80bp SQ4mC mixed C/mC short control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a 80bp synthetic oligo with a variety of different C and mC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq4mc_hmc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "hmC specificity on 80bp SQ4mC mixed C/mC short control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a 80bp synthetic oligo with a variety of different C and mC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq4mc_mc_precision",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "mC precision on 80bp SQ4mC mixed C/mC short control",
+                    "description": "Precision for measuring methylated CpGs calculated from an 80bp synthetic oligo with a variety of different C and mC states at CpGs",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "SQ2hmC (Hydroxymethylated Oligo) Control Accuracy",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "dqs_ss_sq2hmc_percent_mc_at_hmc",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Percent hmC called as mC on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "The percentage of hmC sites miscalled as mC on an 80bp synthetic oligo with a variety of different C and hmC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_percent_hmc_at_hmc",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Percent hmC called as hmC on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "The percentage of hmC sites correctly called as hmC on an 80bp synthetic oligo with a variety of different C and hmC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_percent_c_at_hmc",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Percent hmC called as C on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "The percentage of hmC sites miscalled as C on an 80bp synthetic oligo with a variety of different C and hmC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_sensitivity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "modC sensitivity on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "Sensitivity for measuring hydroxy-methylated CpGs calculated from an 80bp synthetic oligo with a variety of different C and hmC states",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "modC specificity on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "Specificity for measuring unmodified CpGs calculated from a 80bp synthetic oligo with a variety of different C and hmC states",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_hmc_sensitivity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "hmC sensitivity on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "Sensitivity for measuring hmC calculated from an 80bp synthetic oligo with a variety of different C and hmC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_hmc_fp2tp",
+                    "optional": true,
+                    "friendlyName": "hmC false positive:true positive ratio",
+                    "description": "Estimated ratio of false positive hmC calls to true positive hmC calls based on false positive hmC calls from unmethylated pUC19, false positive hmC calls on methylated lambda, and true positive calls on an 80bp synthetic oligo. The calculation is scaled relative to an estimated distribution of C, mC, and hmC in the human genome of 0.44, 0.55, 0.01 respectively.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_mc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "mC specificity on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "Specificity for measuring mC calculated from an 80bp synthetic oligo with a variety of different C and hmC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_hmc_specificity",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "hmC specificity on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "Specificity for measuring hmC calculated from an 80bp synthetic oligo with a variety of different C and hmC states at CpGs",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "dqs_ss_sq2hmc_hmc_precision",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "hmC precision on 80bp SQ2hmC mixed C/hmC short control",
+                    "description": "Precision for measuring hmC calculated from an 80bp synthetic oligo with a variety of different C and hmC states at CpGs",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "Read Pair Resolution (Prelude)",
+            "visibility": "both",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "prelude_naive_resolve_attempted_resolve_reads",
+                    "friendlyName": "Reads after trimming and quality filtering",
+                    "description": "The total number of read-pairs (R1/R2 read-pairs) remaining after trimming and quality filtering",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_naive_resolve_attempted_resolve_bases",
+                    "friendlyName": "Bases after trimming and quality filtering",
+                    "description": "The total number of base-pairs (R1/R2 base-pairs) remaining after trimming and quality filtering",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_naive_resolve_resolved_reads",
+                    "friendlyName": "Reads that resolve naively",
+                    "description": "The total number of reads that can be resolved into genetic and epigenetic sequences without prior pairwise alignment",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_naive_resolve_resolved_reads_percentage",
+                    "friendlyName": "Percentage of reads that resolve naively",
+                    "numFormat": "percent",
+                    "description": "The percentage of trimmed reads that can be resolved into genetic and epigenetic sequences without prior pairwise alignment",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_biopython_resolve_attempted_resolve_reads",
+                    "friendlyName": "Reads to rescue via pairwise alignment",
+                    "description": "The total number of reads for which a pairwise alignment will be attempted in order to resolve into genetic and epigenetic sequences",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_biopython_resolve_attempted_resolve_reads_percentage",
+                    "friendlyName": "Percentage of reads to rescue via pairwise alignment",
+                    "numFormat": "percent",
+                    "description": "The percentage of trimmed reads for which a pairwise alignment will be attempted in order to resolve into genetic and epigenetic sequences",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_biopython_resolve_resolved_reads",
+                    "friendlyName": "Reads rescued via pairwise alignment",
+                    "description": "The number of reads that were able to be resolved into genetic and epigenetic sequences after a pairwise alignment",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_biopython_resolve_resolved_reads_percentage",
+                    "friendlyName": "Percentage of reads rescued via pairwise alignment",
+                    "numFormat": "percent",
+                    "description": "The percentage of reads for which a pairwise alignment was attempted that were able to be resolved into genetic and epigenetic sequences after a pairwise alignment",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_total_reads_retained",
+                    "friendlyName": "Total resolved reads",
+                    "description": "The total number of resolved reads usable for downstream analysis (made up of those that resolved naively and those that were rescued)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_reads_remaining_before_compute_mm_tag_percentage",
+                    "friendlyName": "Percentage of trimmed reads that resolve",
+                    "numFormat": "percent",
+                    "description": "The percentage of trimmed, quality-filtered reads usable for downstream analysis (made up of those that resolved naively and those that were rescued)",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_total_reads_retained_percentage",
+                    "numFormat": "percent",
+                    "friendlyName": "Percentage of input reads that resolve",
+                    "description": "The percentage of the total input read pairs in the initial input FASTQ files that remains as resolved reads after processing through the resolution algorithm",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_create_resolved_read_discarded",
+                    "friendlyName": "Total discarded reads in resolution",
+                    "description": "The total number of trimmed, quality-filtered reads discarded as not representing the expected construct / format to resolve into genetic / epigenetic sequences",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_create_resolved_read_discarded_percentage",
+                    "friendlyName": "Percentage of trimmed reads that are discarded",
+                    "numFormat": "percent",
+                    "description": "The percentage of trimmed, quality-filtered reads discarded as not representing the expected construct / format to resolve into genetic / epigenetic sequences",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_rr_total_bases_retained_percentage",
+                    "friendlyName": "Percentage of trimmed bases that resolve",
+                    "numFormat": "percent",
+                    "description": "The percentage of trimmed, quality-filtered bases available for downstream analysis after resolution and further trimming",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_prelude_general_stats_rr_total_bases_retained",
+                    "numFormat": "percent",
+                    "friendlyName": "Percentage of input bases that resolve",
+                    "description": "The percentage of the total input base-pairs in the initial input FASTQ files that remains as resolved bases after processing through the resolution algorithm",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_rr_total_usable_bases_retained_percentage",
+                    "friendlyName": "Percentage of trimmed bases that resolve (excluding N)",
+                    "numFormat": "percent",
+                    "description": "The percentage of trimmed, quality-filtered bases excluding Ns arising from resolution and tail C masking ",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_prelude_general_stats_rr_total_usable_bases_retained",
+                    "numFormat": "percent",
+                    "friendlyName": "Percentage of input bases that resolve (excluding N)",
+                    "description": "The percentage of the total input base-pairs in the initial input FASTQ files that remains as resolved bases after processing through the resolution algorithm",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "Resolution Error Rates",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "prelude_resolved_suppressed_error_percentage",
+                    "friendlyName": "Percentage of trimmed bases which resolve with suppressed error",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases that resolve with suppressed error",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolved_other_n_percentage",
+                    "friendlyName": "Percentage of trimmed bases which resolve with other Ns",
+                    "description": "The percentage of bases that resolve with other Ns including sequencer Ns, alignment gaps, etc",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_0_percentage",
+                    "friendlyName": "Percentage of bases with error 0 (A-C)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 0",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_1_percentage",
+                    "friendlyName": "Percentage of bases with error 1 (A-G)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 1",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_2_percentage",
+                    "friendlyName": "Percentage of bases with error 2 (A-T)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 2",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_3_percentage",
+                    "friendlyName": "Percentage of bases with error 3 (C-A)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 3",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_4_percentage",
+                    "friendlyName": "Percentage of bases with error 4 (C-G)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 4",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_5_percentage",
+                    "friendlyName": "Percentage of bases with error 5 (C-T)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 5",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_6_percentage",
+                    "friendlyName": "Percentage of bases with error 6 (G-C) ",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 6",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_7_percentage",
+                    "friendlyName": "Percentage of bases with error 7 (G-T)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 7",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_8_percentage",
+                    "friendlyName": "Percentage of bases with error 8 (T-A)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 8",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_resolve_error_9_percentage",
+                    "friendlyName": "Percentage of bases with error 9 (T-G)",
+                    "numFormat": "percent",
+                    "description": "The percentage of bases with error 9",
+                    "visibility": "internal"
+                }
+            ]
+        },
+        {
+            "sectionName": "Trimming (Prelude)",
+            "visibility": "both",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "prelude_general_stats_total_reads_processed",
+                    "optional": true,
+                    "friendlyName": "Total input read pairs",
+                    "description": "The total number of read-pairs (R1/R2 read-pairs) provided as input to the pipeline ",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_trimming_reads_discarded",
+                    "optional": true,
+                    "friendlyName": "Reads discarded during trimming",
+                    "description": "Number of read-pairs filtered out after trimming as too short or having too many N",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_r1_total_bases_processed",
+                    "optional": true,
+                    "friendlyName": "R1 processed bases",
+                    "description": "Total number of R1 bases provided as input to the pipeline",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_r2_total_bases_processed",
+                    "optional": true,
+                    "friendlyName": "R2 processed bases",
+                    "description": "Total number of R2 bases provided as input to the pipeline",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_splitsingleread_successfully_split_reads",
+                    "optional": true,
+                    "friendlyName": "Reads split by hairpin search",
+                    "description": "Ultima specific read splitting by search of hairpin sequence",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_splitsinglereadmissinghairpin_successfully_split_reads",
+                    "optional": true,
+                    "friendlyName": "Reads split by kmer search",
+                    "description": "Ultima specific read splitting by search of reverse complement sequence",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_quality_trim_r1_bases_removed",
+                    "optional": true,
+                    "friendlyName": "R1 bases removed during quality trimming",
+                    "description": "Total number of R1 bases removed during quality trimming",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_quality_trim_r2_bases_removed",
+                    "optional": true,
+                    "friendlyName": "R2 bases removed during quality trimming",
+                    "description": "Total number of R2 bases removed during quality trimming",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_general_stats_quality_trim_discarded",
+                    "optional": true,
+                    "friendlyName": "Reads filtered because of quality filter",
+                    "description": "Total number of reads removed during quality filter",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_hp_trim_r1_adapters_found",
+                    "optional": true,
+                    "friendlyName": "R1 hairpins trimmed",
+                    "description": "Total number of hairpins trimmed from R1",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_hp_trim_r2_adapters_found",
+                    "optional": true,
+                    "friendlyName": "R2 hairpins trimmed",
+                    "description": "Total number of hairpins trimmed from R2",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_polyg_trim_r1_adapters_found",
+                    "optional": true,
+                    "friendlyName": "R1 poly-G tails trimmed",
+                    "description": "Total number of R1 poly-G tails trimmed. If 9 or more consecutive G's are observed at the end of a read, then these as inferred to be an artefact of sequencing and are trimmed off.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_polyg_trim_r2_adapters_found",
+                    "optional": true,
+                    "friendlyName": "R2 poly-G tails trimmed",
+                    "description": "Total number of R2 poly-G tails trimmed. If 9 or more consecutive G's are observed at the end of a read, then these as inferred to be an artefact of sequencing and are trimmed off.",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "prelude_general_stats_concatemer_filter_discarded",
+                    "optional": true,
+                    "friendlyName": "Reads pairs discarded because of concatemer filter",
+                    "description": "Reads pairs discarded because of concatemer filter",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_general_stats_concatemer_filter_discarded_percentage",
+                    "optional": true,
+                    "numFormat": "percent",
+                    "friendlyName": "Percentage read pairs discarded because of concatemer filter",
+                    "description": "Percentage read pairs discarded because of concatemer filter",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_concatemer_filter_r1_adapters_found",
+                    "optional": true,
+                    "friendlyName": "R1 concatemer found",
+                    "description": "The total number of R1 where a concatemer sequence is identified after hairpin trimming",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "prelude_concatemer_filter_r2_adapters_found",
+                    "optional": true,
+                    "friendlyName": "R2 concatemer found",
+                    "description": "The total number of R2 where a concatemer sequence is identified after hairpin trimming",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_prelude_naive_resolve_attempted_resolve_reads",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Percentage of input reads remaining after trimming and quality filtering",
+                    "description": "The percentage of the total input reads in the initial input FASTQ files that is remaining after initial trimming and quality filtering in the prelude module",
+                    "visibility": "both"
+                },
+                {
+                    "fieldName": "fraction_of_pipeline_input_prelude_naive_resolve_attempted_resolve_bases",
+                    "numFormat": "percent",
+                    "optional": true,
+                    "friendlyName": "Percentage of input bases remaining after trimming and quality filtering",
+                    "description": "The percentage of the total input bases in the initial input FASTQ files that is remaining after initial trimming and quality filtering in the prelude module",
+                    "visibility": "both"
+                }
+            ]
+        },
+        {
+            "sectionName": "Demultiplexing",
+            "visibility": "internal",
+            "optional": true,
+            "fields": [
+                {
+                    "fieldName": "demuxqc_index",
+                    "optional": true,
+                    "friendlyName": "Index 1 used for demultiplexing",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_index2",
+                    "optional": true,
+                    "friendlyName": "Index 2 used for demultiplexing",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_num_reads",
+                    "optional": true,
+                    "friendlyName": "Number of reads for sample",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_num_perfect_index_reads",
+                    "optional": true,
+                    "friendlyName": "Number of reads for sample with a perfect index match",
+                    "description": "Reads that demuxed to the sample without any mismatches, regardless of the mismatch allowed settings in BCL convert. Stat from demux_stats.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_num_one_mismatch_index_reads",
+                    "optional": true,
+                    "friendlyName": "Number of reads for sample with one mismatch in the index",
+                    "description": "Reads that demuxed to the sample with 1 mismatch. Only possible if all indexes had enough distance between them. Stat from demux_stats.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_one_mismatch_proportion",
+                    "optional": true,
+                    "friendlyName": "Proportion of reads for sample with one mismatch to index",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_run_undetermined_prop",
+                    "optional": true,
+                    "friendlyName": "Proportion of undetermined reads in run",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_num_polygindex_reads",
+                    "optional": true,
+                    "friendlyName": "Number of reads that failed to demultiplex because of a polyG index",
+                    "description": "Reads that failed demux, for which at least one of the indexes still matched, but the other index is a polyG (at least 5 Gs). This is calculated from top unknown barcodes. Only calculated if all indexes are unique and each sample can be identified by either index.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_num_singleindex_reads",
+                    "optional": true,
+                    "friendlyName": "Number of reads that failed to demultiplex because of a wrong index",
+                    "description": "Reads that failed demux, for which at least one of the indexes still matched, but the other index was wrong, including polyG or Ns or others. This is calculated from top unknown barcodes. Only calculated if all indexes are unique and each sample can be identified by either index.",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_prop_singleindex_reads",
+                    "optional": true,
+                    "friendlyName": "Proportion of reads that failed to demultiplex because of a wrong index",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_prop_polygindex_reads",
+                    "optional": true,
+                    "friendlyName": "Proportion of reads that failed to demultiplex because of a polyG index",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_run_polyg_prop",
+                    "optional": true,
+                    "friendlyName": "Proportion of reads in the run with polyG indexes",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_run_polyg_1_prop",
+                    "optional": true,
+                    "friendlyName": "Proportion of reads in the run with polyG index 1",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_run_polyg_2_prop",
+                    "optional": true,
+                    "friendlyName": "Proportion of reads in the run with polyG index 2",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_run_phix_prop",
+                    "optional": true,
+                    "friendlyName": "Proportion of PhiX reads in the run",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                },
+                {
+                    "fieldName": "demuxqc_run_other_unknown_prop",
+                    "optional": true,
+                    "friendlyName": "Proportion of reads that failed demultiplexing in the run",
+                    "numFormat": "percent",
+                    "visibility": "internal"
+                }
+            ]
+        }
+    ]
+}

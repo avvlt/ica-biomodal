@@ -1,0 +1,16 @@
+2025-12-16T23:09:28.139Z  INFO  Running biomodal CLI
+    command: biomodal run duet --test
+    version: 2.0.0
+    cwd: /data/biomod
+    development_mode: false
+2025-12-16T23:09:28.141Z  DEBUG  Test mode selected, skipping validation of input parameters
+2025-12-16T23:09:28.141Z  INFO  Nextflow main config file not parsed yet, parsing now
+2025-12-16T23:09:28.143Z  DEBUG  Nextflow main config file parsed successfully
+    filePath: /data/biomod/pipelines/duet/1.5.0/nextflow.config
+2025-12-16T23:09:28.143Z  DEBUG  Extracting Nextflow binary
+2025-12-16T23:09:28.143Z  DEBUG  Nextflow binary extracted successfully to: /tmp/nextflow-binary3367400867/nextflow
+2025-12-16T23:09:28.144Z  INFO  Launching Nextflow pipeline
+2025-12-16T23:09:28.144Z  DEBUG  Command run
+    command: /tmp/nextflow-binary3367400867/nextflow run /data/biomod/pipelines/duet/1.5.0/main.nf -profile paths -c /data/biomod/nextflow_override.config -work-dir /data/biomod --input_path /data/biomod/test_data/duet/1.5.0/nf-input --lib_prefix CEG9330132-19-01_S12_L001 --meta_file /data/biomod/test_data/duet/1.5.0/CEGX_Run_meta.csv --mode 5bp --output_path /data/biomod/nf-results --ref_genome GRCh38Decoy --reference_path /data/biomod/1.0.5_GRCh38Decoy --run_name RunXYZ --tag 2025-12-16T23:09:28Z
+2025-12-16T23:10:02.828Z  ERROR  Command execution failed
+    error message: unable to run the duet test pipeline: exit status 1

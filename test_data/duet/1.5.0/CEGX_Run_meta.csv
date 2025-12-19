@@ -1,0 +1,4 @@
+sample_id,CEG9330132_19_01,CEG9330132_19_02,CEG9330132_19_03
+sample_type,Type_A,Type_B,Type_C
+indication,Indication_P,Indication_Q,Indication_R
+meta_field_example,Meta_field_X,Meta_field_Y,Meta_field_Z

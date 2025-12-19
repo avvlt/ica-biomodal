@@ -1,0 +1,149 @@
+#!/usr/bin/env bash
+
+performance_test_output_bucket="gs://duet_performance-tests/nf-results"
+
+PERF_1386_duet_modC_superdeep_umi_unaware(){
+
+  run_id="1386"
+  suffix="extreme-deep-UMI-unaware"
+  test="PERFORMANCE"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$performance_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "CEG"
+mode            : "5bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+umi: false
+variant_calling_region: ""
+EOF
+}
+
+PERF_1386_duet_modC_superdeep_umi_aware(){
+
+  run_id="1386"
+  suffix="extreme-deep-UMI"
+  test="PERFORMANCE"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$performance_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "CEG"
+mode            : "5bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+umi: true
+variant_calling_region: ""
+EOF
+}
+
+PERF_1856_duet_evoC_moderate_deep(){
+
+  run_id="1856"
+  suffix="deep-30X-evoC"
+  test="PERFORMANCE"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$performance_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "Downsampled_30X_pipeline_test/CEG"
+mode            : "6bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+variant_calling_region: ""
+EOF
+}
+
+PERF_1856_duet_evoC_CHG_CHH_moderate_deep(){
+
+  run_id="1856"
+  suffix="deep-30X-evoC-CHG-CHH"
+  test="PERFORMANCE"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$performance_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "Downsampled_30X_pipeline_test/CEG"
+mode            : "6bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+variant_calling_region: ""
+chg_chh_contexts : true
+EOF
+}
+
+PERF_1819_shallow_fQC(){
+
+  run_id="1819"
+  suffix="shallow-1819"
+  test="PERFORMANCE"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$performance_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "fQC/CEG"
+mode            : "6bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+variant_calling_region: ""
+EOF
+}
+
+PERF_1856_duet_evoC_cramVSbam_cram_deep(){
+
+  run_id="1856"
+  suffix="deep-30X-crams_6bp"
+  test="PERFORMANCE"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$performance_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "Downsampled_30X_pipeline_test/CEG1856-CR01-D2132-002"
+mode            : "6bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+publish_crams : true
+variant_calling_region: ""
+
+EOF
+}
+
+PERF_1856_duet_evoC_cramVSbam_bam_deep(){
+
+  run_id="1856"
+  suffix="deep-30X-bams_6bp"
+  test="PERFORMANCE"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$performance_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "Downsampled_30X_pipeline_test/CEG1856-CR01-D2132-002"
+mode            : "6bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+publish_crams : false
+variant_calling_region: ""
+EOF
+}

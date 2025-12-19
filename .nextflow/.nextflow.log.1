@@ -1,0 +1,592 @@
+Dec-16 23:09:32.435 [main] DEBUG nextflow.cli.Launcher - $> nextflow run /data/biomod/pipelines/duet/1.5.0/main.nf -profile paths -c /data/biomod/nextflow_override.config -work-dir /data/biomod --input_path /data/biomod/test_data/duet/1.5.0/nf-input --lib_prefix CEG9330132-19-01_S12_L001 --meta_file /data/biomod/test_data/duet/1.5.0/CEGX_Run_meta.csv --mode 5bp --output_path /data/biomod/nf-results --ref_genome GRCh38Decoy --reference_path /data/biomod/1.0.5_GRCh38Decoy --run_name RunXYZ --tag '2025-12-16T23:09:28Z'
+Dec-16 23:09:32.716 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.04.8
+Dec-16 23:09:32.851 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/data/.nextflow/plugins; core-plugins: nf-amazon@2.15.0-patch2,nf-azure@1.16.0-patch1,nf-cloudcache@0.4.3,nf-codecommit@0.2.3,nf-console@1.2.1,nf-google@1.21.1,nf-k8s@1.0.1,nf-tower@1.11.4-patch2,nf-wave@1.12.1
+Dec-16 23:09:32.946 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-16 23:09:32.949 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-16 23:09:32.955 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Dec-16 23:09:32.985 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-16 23:09:33.041 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /data/biomod/pipelines/duet/1.5.0/nextflow.config
+Dec-16 23:09:33.058 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /data/biomod/nextflow_override.config
+Dec-16 23:09:33.064 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /data/biomod/pipelines/duet/1.5.0/nextflow.config
+Dec-16 23:09:33.066 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /data/biomod/nextflow_override.config
+Dec-16 23:09:33.141 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /data/.nextflow/secrets/store.json
+Dec-16 23:09:33.152 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@2bc12da] - activable => nextflow.secret.LocalSecretsProvider@2bc12da
+Dec-16 23:09:33.195 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `paths`
+Dec-16 23:09:39.532 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `paths`
+Dec-16 23:09:39.593 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [azurebatch, fail_fast, local, docker, sge, slurm, dev, gcp, gcpbatch, super_seq, paths, basemount, deep_seq, local_deep_seq, awsbatch, singularity, lsf]
+Dec-16 23:09:39.724 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Dec-16 23:09:39.787 [main] DEBUG nextflow.cli.CmdRun - Launching `/data/biomod/pipelines/duet/1.5.0/main.nf` [nauseous_jang] DSL2 - revision: c04799865d
+Dec-16 23:09:39.791 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-16 23:09:39.792 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Dec-16 23:09:39.908 [main] DEBUG nextflow.Session - Session UUID: c5aa88ed-df9c-4724-bf29-8b3e7fb5ca38
+Dec-16 23:09:39.909 [main] DEBUG nextflow.Session - Run name: nauseous_jang
+Dec-16 23:09:39.909 [main] DEBUG nextflow.Session - Executor pool size: 2
+Dec-16 23:09:39.932 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-16 23:09:39.943 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=10; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-16 23:09:40.070 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.04.8 build 5956
+  Created: 06-10-2025 21:19 UTC 
+  System: Linux 6.1.141-155.222.amzn2023.x86_64
+  Runtime: Groovy 4.0.26 on OpenJDK 64-Bit Server VM 21-internal-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 328632@n-1588018120-i1588018120-cfd4fdfc6-8jqzj [100.64.12.145]
+  CPUs: 2 - Mem: 7.7 GB (585.3 MB) - Swap: 0 (0)
+Dec-16 23:09:40.132 [main] DEBUG nextflow.Session - Work-dir: /data/biomod [ext2/ext3]
+Dec-16 23:09:40.245 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Dec-16 23:09:40.276 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Dec-16 23:09:40.292 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Dec-16 23:09:40.400 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-16 23:09:40.437 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 3; maxThreads: 1000
+Dec-16 23:09:40.579 [main] DEBUG nextflow.Session - Session start
+Dec-16 23:09:41.475 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Dec-16 23:09:58.430 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:58.431 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:58.444 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Dec-16 23:09:58.460 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=2; memory=7.7 GB; capacity=2; pollInterval=100ms; dumpInterval=5m
+Dec-16 23:09:58.466 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Dec-16 23:09:58.544 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'resolve_align:FASTQC_RAW': maxForks=0; fair=false; array=0
+Dec-16 23:09:58.790 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:58.791 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:58.792 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'resolve_align:PRELUDE': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.002 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.004 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.006 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'resolve_align:FASTQC_RESOLVED': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.044 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.044 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.046 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'resolve_align:BWA_MEM2': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.121 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.123 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.124 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'resolve_align:SAMTOOLS_MERGE_LANES': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.153 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.154 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.157 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'resolve_align:PRESEQ': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.310 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.310 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.325 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'bamlet:BAMLET': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.393 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.393 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.394 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'bamlet:QUALIMAP_BAMQC': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.597 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.597 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.599 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'bam_stats_genome:TSS_BIAS': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.632 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.633 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.634 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'bam_stats_genome:DEEPTOOLS_PLOTFINGERPRINT': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.676 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.676 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.677 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'bam_stats_genome:PICARD_GCBIAS': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.804 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.805 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.806 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'bam_stats_long_ctrl:LONG_CTRL_GENETIC_ACCURACY': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.892 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.893 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.894 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'variant_calling:HAPLOTYPE_CALLER': maxForks=0; fair=false; array=0
+Dec-16 23:09:59.961 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:09:59.961 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:09:59.962 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'variant_calling:ASM': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.097 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.097 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.098 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'mbias:GENOME_MBIAS': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.218 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.219 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.220 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_genome:EPIQUANT_BAM2ZARR': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.274 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.275 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.276 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_genome:MODALITY_EXPORT': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.343 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.344 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.347 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_genome:JOIN_ZARR_STORES': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.408 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.409 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.410 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_short_ctrl:EPIQUANT_BAM2ZARR': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.441 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.441 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.446 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_short_ctrl:MODALITY_EXPORT': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.496 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.497 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.497 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_short_ctrl:JOIN_ZARR_STORES': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.557 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.558 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.559 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_long_ctrl:EPIQUANT_BAM2ZARR': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.584 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.584 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.585 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_long_ctrl:MODALITY_EXPORT': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.635 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.636 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.639 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'epiquant_long_ctrl:JOIN_ZARR_STORES': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.860 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.861 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.862 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'summary:DQSPY': maxForks=0; fair=false; array=0
+Dec-16 23:10:00.983 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:00.983 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:00.984 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'summary:PIPELINE_REPORT': maxForks=0; fair=false; array=0
+Dec-16 23:10:01.079 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Dec-16 23:10:01.079 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Dec-16 23:10:01.080 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'summary:MULTIQC': maxForks=0; fair=false; array=0
+Dec-16 23:10:01.097 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: PICARD_TARGETED_METRICS, ULTIMA_DEDUP_LONG_CTRL, pUC19_MBIAS, summary:PIPELINE_REPORT, bam_stats_genome:TSS_BIAS, GENETIC_ACCURACY_ALL, mbias:GENOME_MBIAS, UMI_TOOLS_DEDUP, MERGE_MBIAS_STATS, DQSPY, bamlet:QUALIMAP_BAMQC, EPIQUANT_MBIAS, epiquant_long_ctrl:EPIQUANT_BAM2ZARR, GENETIC_ACCURACY, bam_stats_genome:PICARD_GCBIAS, summary:DQSPY, GENOMICS_DB_IMPORT, resolve_align:FASTQC_RESOLVED, QUALIMAP_BAMQC, GERMLINE_VARIANT_METRICS, bam_stats_genome:DEEPTOOLS_PLOTFINGERPRINT, GENOME_MBIAS, LONG_CTRL_GENETIC_ACCURACY, GENOTYPE_GVCFS, epiquant_long_ctrl:MODALITY_EXPORT, BAMLET, SPLIT_FASTQS_SINGLE, PRELUDE, FASTQC_TRIMMED, SAMTOOLS_CRAM_TO_FASTQ_PAIRED, FASTQC_RAW, epiquant_genome:EPIQUANT_BAM2ZARR, PIPELINE_REPORT, summary:MULTIQC, MUTECT2, SAMTOOLS_MERGE_LANES, SEQTK_SAMPLE, resolve_align:PRESEQ, variant_calling:HAPLOTYPE_CALLER, BIOMODAL_COLLAPSE, epiquant_short_ctrl:EPIQUANT_BAM2ZARR, MERGE_ASM_OUTPUTS, PRELUDE_ULTIMA, GENETIC_ACCURACY_ACCEPTABLE, PICARD_GCBIAS, epiquant_long_ctrl:JOIN_ZARR_STORES, ULTIMA_DEDUP, BAM_TO_CRAM, SAMTOOLS_CRAM_TO_FASTQ_SINGLE, FASTQC, DEEPTOOLS_PLOTFINGERPRINT, bamlet:BAMLET, SPLIT_INTERVALS, LAMBDA_MBIAS, MULTIQC, MODALITY_EXPORT, INLINE_UMIS, QUALIMAP, HAPLOTYPE_CALLER, epiquant_short_ctrl:MODALITY_EXPORT, JOIN_ZARR_STORES, epiquant_genome:JOIN_ZARR_STORES, resolve_align:BWA_MEM2, MERGE_LANES_ULTIMA_DEDUP, ASM, MERGE_UMI_STATS, MERGE_LANES_UMI_DEDUP, MERGE_INLINEUMI_STATS, resolve_align:SAMTOOLS_MERGE_LANES, PUBLISH_CRAMS, SOMATIC_VARIANT_METRICS, MERGE_JOINT_VCFS, BWA_MEM2, REFERENCE_EDITOR, TSS_BIAS, SAMTOOLS_MERGE_INTERVALS, epiquant_genome:MODALITY_EXPORT, resolve_align:FASTQC_RAW, DEEPTOOLS_TARGETED_FRIP, bam_stats_long_ctrl:LONG_CTRL_GENETIC_ACCURACY, SPLIT_FASTQS_PAIRED, EPIQUANT_BAM2ZARR, FLEXBAR_PRE_RESOLUTION, FASTQC_RESOLVED, resolve_align:PRELUDE, SPLIT_LANES, PRESEQ, GENETIC_ACCURACY_RESCUED, variant_calling:ASM, UMI_TOOLS_DEDUP_INTERVAL, epiquant_short_ctrl:JOIN_ZARR_STORES
+Dec-16 23:10:01.109 [main] DEBUG nextflow.Session - Igniting dataflow network (72)
+Dec-16 23:10:01.122 [PathVisitor-1] DEBUG nextflow.file.PathVisitor - files for syntax: glob; folder: /data/biomod/test_data/duet/1.5.0/nf-input/; pattern: CEG9330132-19-01_S12_L001*_R{1,2}*.f*q.gz; options: [followLinks:true, checkIfExists:true]
+Dec-16 23:10:01.126 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > resolve_align:FASTQC_RAW
+Dec-16 23:10:01.136 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > resolve_align:PRELUDE
+Dec-16 23:10:01.136 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > resolve_align:FASTQC_RESOLVED
+Dec-16 23:10:01.143 [PathVisitor-2] DEBUG nextflow.file.PathVisitor - files for syntax: glob; folder: ./nf-input/; pattern: CEG9330132-19-01_S12_L001*successful_RR.f*q.gz; options: [checkIfExists:false, followLinks:true]
+Dec-16 23:10:01.144 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > resolve_align:BWA_MEM2
+Dec-16 23:10:01.145 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > resolve_align:SAMTOOLS_MERGE_LANES
+Dec-16 23:10:01.146 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > resolve_align:PRESEQ
+Dec-16 23:10:01.147 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > bamlet:BAMLET
+Dec-16 23:10:01.148 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > bamlet:QUALIMAP_BAMQC
+Dec-16 23:10:01.158 [PathVisitor-2] DEBUG nextflow.file.PathVisitor - No such file or directory: ./nf-input/ -- Skipping visit
+Dec-16 23:10:01.168 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > bam_stats_genome:TSS_BIAS
+Dec-16 23:10:01.197 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > bam_stats_genome:DEEPTOOLS_PLOTFINGERPRINT
+Dec-16 23:10:01.197 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > bam_stats_genome:PICARD_GCBIAS
+Dec-16 23:10:01.201 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > bam_stats_long_ctrl:LONG_CTRL_GENETIC_ACCURACY
+Dec-16 23:10:01.201 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > variant_calling:HAPLOTYPE_CALLER
+Dec-16 23:10:01.208 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > variant_calling:ASM
+Dec-16 23:10:01.209 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > mbias:GENOME_MBIAS
+Dec-16 23:10:01.210 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_genome:EPIQUANT_BAM2ZARR
+Dec-16 23:10:01.210 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_genome:MODALITY_EXPORT
+Dec-16 23:10:01.210 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_genome:JOIN_ZARR_STORES
+Dec-16 23:10:01.221 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_short_ctrl:EPIQUANT_BAM2ZARR
+Dec-16 23:10:01.222 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_short_ctrl:MODALITY_EXPORT
+Dec-16 23:10:01.222 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_short_ctrl:JOIN_ZARR_STORES
+Dec-16 23:10:01.222 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_long_ctrl:EPIQUANT_BAM2ZARR
+Dec-16 23:10:01.222 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_long_ctrl:MODALITY_EXPORT
+Dec-16 23:10:01.250 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > epiquant_long_ctrl:JOIN_ZARR_STORES
+Dec-16 23:10:01.250 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > summary:DQSPY
+Dec-16 23:10:01.251 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > summary:PIPELINE_REPORT
+Dec-16 23:10:01.251 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > summary:MULTIQC
+Dec-16 23:10:01.254 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_2d175278b36f41fa: /data/biomod/pipelines/duet/1.5.0/modules/modality_export.nf
+  Script_df81895417c9831f: /data/biomod/pipelines/duet/1.5.0/modules/samtools_merge.nf
+  Script_24c615bf3560b709: /data/biomod/pipelines/duet/1.5.0/modules/picard_targeted_metrics.nf
+  Script_2fa4d77be7f9cee6: /data/biomod/pipelines/duet/1.5.0/modules/genotype_gvcfs.nf
+  Script_6ee59964c98918a8: /data/biomod/pipelines/duet/1.5.0/modules/split_intervals.nf
+  Script_7293b3dcfb4a0ba6: /data/biomod/pipelines/duet/1.5.0/modules/inline_umis.nf
+  Script_409f6e73f75ff2dd: /data/biomod/pipelines/duet/1.5.0/modules/biomodal_collapse.nf
+  Script_d5d12945a75230e1: /data/biomod/pipelines/duet/1.5.0/workflows/mbias.nf
+  Script_1c0720e861a544bf: /data/biomod/pipelines/duet/1.5.0/modules/bamlet.nf
+  Script_07e222bf03f39a0a: /data/biomod/pipelines/duet/1.5.0/workflows/epiquant_v2.nf
+  Script_b37a1e52ac1d03cd: /data/biomod/pipelines/duet/1.5.0/modules/preseq.nf
+  Script_7042b38135a148c6: /data/biomod/pipelines/duet/1.5.0/modules/asm.nf
+  Script_98a4952a98904a9d: /data/biomod/pipelines/duet/1.5.0/modules/long_ctrl_genetic_accuracy.nf
+  Script_1c064fe0d99e09b4: /data/biomod/pipelines/duet/1.5.0/main.nf
+  Script_af7cf8566b55580f: /data/biomod/pipelines/duet/1.5.0/modules/flexbar.nf
+  Script_dc54ac3a3d2749fd: /data/biomod/pipelines/duet/1.5.0/modules/genomics_db_import.nf
+  Script_325e30bcf3f7ec3e: /data/biomod/pipelines/duet/1.5.0/modules/split_fastqs.nf
+  Script_f9de6429a77a92a9: /data/biomod/pipelines/duet/1.5.0/workflows/summary.nf
+  Script_e1a80d201690bb05: /data/biomod/pipelines/duet/1.5.0/modules/haplotype_caller.nf
+  Script_c3161d30ea69c0fc: /data/biomod/pipelines/duet/1.5.0/modules/pipeline_report.nf
+  Script_d1487dade8649b1b: /data/biomod/pipelines/duet/1.5.0/modules/picard_gcbias.nf
+  Script_464f05009e1ae2b9: /data/biomod/pipelines/duet/1.5.0/workflows/bamlet_v2.nf
+  Script_e09a8f0d988c17b2: /data/biomod/pipelines/duet/1.5.0/modules/reference_editor.nf
+  Script_9a84ff68420013ed: /data/biomod/pipelines/duet/1.5.0/modules/somatic_variant_metrics.nf
+  Script_63d601137c51ac21: /data/biomod/pipelines/duet/1.5.0/modules/dqspy.nf
+  Script_e5b58e16ab7c6387: /data/biomod/pipelines/duet/1.5.0/modules/germline_variant_metrics.nf
+  Script_8daddd9eafe03792: /data/biomod/pipelines/duet/1.5.0/modules/merge_joint_vcfs.nf
+  Script_465e7eafdf91883a: /data/biomod/pipelines/duet/1.5.0/modules/deeptools.nf
+  Script_a051df7f26facddc: /data/biomod/pipelines/duet/1.5.0/modules/epiquant_bam2zarr.nf
+  Script_b2eb4b8eb1fc391f: /data/biomod/pipelines/duet/1.5.0/modules/fastqc.nf
+  Script_b2c7c65c4ff7c0af: /data/biomod/pipelines/duet/1.5.0/modules/stats_merge.nf
+  Script_fb6cc5d66565feec: /data/biomod/pipelines/duet/1.5.0/modules/bwa_mem2.nf
+  Script_2c23cada2691a085: /data/biomod/pipelines/duet/1.5.0/modules/tss_cov_bias.nf
+  Script_e646e5abdc8ecc3b: /data/biomod/pipelines/duet/1.5.0/modules/join_zarr_stores.nf
+  Script_6ad400d02846a24c: /data/biomod/pipelines/duet/1.5.0/workflows/dedup_intervals.nf
+  Script_3ada236d0b5533a2: /data/biomod/pipelines/duet/1.5.0/modules/bam_to_cram.nf
+  Script_bb257413142c2b8c: /data/biomod/pipelines/duet/1.5.0/modules/samtools_cram_to_fastq.nf
+  Script_0fe9d8d51f7aa5dd: /data/biomod/pipelines/duet/1.5.0/modules/multiqc.nf
+  Script_fa66096216fca552: /data/biomod/pipelines/duet/1.5.0/modules/umi_tools_dedup.nf
+  Script_abcba074005115eb: /data/biomod/pipelines/duet/1.5.0/workflows/resolve_align.nf
+  Script_491063cba325bbcd: /data/biomod/pipelines/duet/1.5.0/workflows/validation_checks.nf
+  Script_fec3c74d53b19c48: /data/biomod/pipelines/duet/1.5.0/workflows/bam_analysis.nf
+  Script_78c8b0cf4e0c18f7: /data/biomod/pipelines/duet/1.5.0/modules/seqtk.nf
+  Script_8e465a97eb8df62b: /data/biomod/pipelines/duet/1.5.0/modules/epiquant_mbias.nf
+  Script_b206efd096ab500a: /data/biomod/pipelines/duet/1.5.0/modules/genetic_accuracy.nf
+  Script_3ee56b19e6c4dab1: /data/biomod/pipelines/duet/1.5.0/workflows/internal_analysis.nf
+  Script_ca91d499a7f37765: /data/biomod/pipelines/duet/1.5.0/workflows/variant_calling.nf
+  Script_baaf35d6a4f278e0: /data/biomod/pipelines/duet/1.5.0/modules/mutect2.nf
+  Script_903670fc4faf0592: /data/biomod/pipelines/duet/1.5.0/modules/prelude.nf
+  Script_36aadd270513831c: /data/biomod/pipelines/duet/1.5.0/modules/qualimap_bamqc.nf
+Dec-16 23:10:01.254 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Dec-16 23:10:01.254 [main] DEBUG nextflow.Session - Session await
+Dec-16 23:10:02.097 [Task submitter] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=resolve_align:PRELUDE (CEG9330132-19-01, L001); work-dir=/data/biomod/d5/0890f4b472f2a3d6b458503cc40ef1
+  error [nextflow.exception.ProcessUnrecoverableException]: Process requirement exceeds available CPUs -- req: 32; avail: 2
+Dec-16 23:10:02.179 [Task submitter] DEBUG nextflow.processor.TaskRun - Unable to dump error of process 'resolve_align:PRELUDE (CEG9330132-19-01, L001)' -- Cause: java.nio.file.NoSuchFileException: /data/biomod/d5/0890f4b472f2a3d6b458503cc40ef1/.command.log
+Dec-16 23:10:02.187 [Task submitter] ERROR nextflow.processor.TaskProcessor - Error executing process > 'resolve_align:PRELUDE (CEG9330132-19-01, L001)'
+
+Caused by:
+  Process requirement exceeds available CPUs -- req: 32; avail: 2
+
+
+Command executed:
+
+  if [[ qtable == "qtable" ]] ;
+  then
+    # Untar qtables
+    tar -xzvf prelude_non_positional_qtables_1.5.0.tar.gz
+  fi
+  
+  identify_correct_qtable.py --r1 CEG9330132-19-01_S12_L001_R1_001.fastq.gz                            --r2 CEG9330132-19-01_S12_L001_R2_001.fastq.gz                            --assay 5bp                            --binning none                            --phred_mode qtable                            --yaml qtable_metadata.yaml                            --instrument_override my_instrument_id=expected_instrument_id
+                             
+  # Read the output from the script
+  qtable_file_name=$(cat qtable.txt)
+  switch=$(cat switch.txt)
+  echo "qtable: ${qtable_file_name}"
+  echo "R1/R2 switch: ${switch}"
+  
+  
+  if [[ -f $qtable_file_name ]]; then
+    echo "${qtable_file_name} is a valid qtable file"
+  else
+    if [[ qtable == "qtable" ]] && [[ $qtable_file_name != "miniseq" ]] ; 
+      then
+      echo "${qtable_file_name} is not a valid qtable file for this input data."
+      echo "The resolution mode is set to qtable, but no compatible qtable was found."
+      echo "This might indicate that the input data is from a sequencer, sequencing chemistry, or RTA software version that is not expected."
+      echo "Please report this error to your biomodal representative."
+      echo "It is still possible to process your data using the min strategy for quality score resolution."
+      echo "Please refer to the biomodal duet multiomics solution software documentation where there is guidance about how to:"
+      echo "a.) Invoke the min strategy for quality score resolution, rather than the qtable strategy"
+      echo "b.) Provide instrument ID override information to map your sequencer ID to a compatible qtable"
+      echo "c.) Set any necessary parameters for alternative sequencing platforms"
+      exit 1
+    fi
+  fi
+  
+  if [[ $switch == "switch" ]] ;
+  then
+    echo "Invoking R1/R2 switch"
+    mv CEG9330132-19-01_S12_L001_R1_001.fastq.gz orig_read1.fastq.gz
+    mv CEG9330132-19-01_S12_L001_R2_001.fastq.gz  CEG9330132-19-01_S12_L001_R1_001.fastq.gz
+    mv orig_read1.fastq.gz CEG9330132-19-01_S12_L001_R2_001.fastq.gz
+  else
+    echo "Not invoking R1/R2 switch" 
+  fi
+  
+  # Prepare Prelude configuration
+  cat << EOL >> prelude_config.yaml
+  general_settings:
+    chunk_size: 4194304
+    output_dir: "CEG9330132-19-01"
+    trim_mode: trim
+    output_unresolved: False
+    output_discarded: False
+    split_discarded: False
+    mode: 5bp
+  
+  steps:
+    - name: "Hard trim"
+      type: "HardCutter"
+      config:
+        front_cut_r1: 1
+        front_cut_r2: 1
+        back_cut_r1: 0
+        back_cut_r2: 0
+    - name: "PolyG trim"
+      type: "BackAdapterTrimmer"
+      config:
+        R1_adapter_sequence: "G{30}"
+        R2_adapter_sequence: "G{30}"
+        min_overlap: 9
+    - name: "Trim Ns"
+      type: "TrimN"
+    - name: "HP trim"
+      type: "HairpinTrimmer"
+      config:
+        R1_adapter_sequence: "AATGACGATGCGTTCGAGCATCGTYATT"
+        R2_adapter_sequence: "AATRACGATGCTCGAACGCATCGTCATT"
+        min_overlap: 3
+        max_error_rate: 0.10714285714285714
+        store_fragment_length_tag: true
+  EOL
+  
+  if [[ false == "true" ]]
+  then
+  cat << EOL >> prelude_config.yaml
+    - name: "TdT trim"
+      type: "HairpinTrimmer"
+      config:
+        R1_adapter_sequence: "T{30}"
+        R2_adapter_sequence: "T{30}"
+        min_overlap: 6
+        max_error_rate: 0.1
+        store_fragment_length_tag: "True"
+    - name: "Trim Ns"
+      type: "TrimN"
+  EOL
+  fi
+  
+  cat << EOL >> prelude_config.yaml
+    - name: "max N filter"
+      type: "MaxNFilter"
+      config:
+        max_N: 5
+    - name: "min length filter"
+      type: "MinLengthFilter"
+      config:
+        min_length: 15
+    - name: "naive resolve"
+      type: "NaiveResolve"
+      config:
+        log_additional_stats: False
+        store_positional_stats: False
+        store_resolution_type : true
+        naive_mismatch_threshold_accept : 0.05
+        fix_mismatch : False
+        
+    - name: "biopython resolve"
+      type: "BiopythonAlignResolve"
+      config:
+        log_additional_stats: False
+        store_positional_stats: False
+        store_resolution_type : true
+        rescue_mismatch_threshold_accept : 0.05
+        local_mismatch_aware_trimming_length : 15
+        fix_mismatch : False
+        
+    - name: "create resolved read"
+      type: "CreateResolvedRead"
+  EOL
+  
+  if [[ qtable == "qtable" ]] && [[ -f $qtable_file_name ]]
+  then
+  echo "Qtable FOUND."
+  cat << EOL >> prelude_config.yaml
+    - name: "qtable phred resolve"
+      type: "PhredQtableResolve"
+      config:
+        quality_table_path: $qtable_file_name
+  EOL
+    if [[ none != "none" ]]
+      then
+        cat <<EOL >> prelude_config.yaml
+        phred_binning_strategy: "none"
+  EOL
+      fi
+  else
+  echo "Qtable NOT FOUND, resorting to MIN strategy"
+  cat << EOL >> prelude_config.yaml
+    - name: "resolve phred"
+      type: "PhredMinResolve"
+  EOL
+    if [[ none != "none" ]]
+      then
+        cat <<EOL >> prelude_config.yaml
+      config:
+        phred_binning_strategy: "none"
+  EOL
+      fi
+  fi
+  
+  if [[ 0 != 0 ]] || 
+     [[ 0 != 0 ]]
+  then
+  cat << EOL >> prelude_config.yaml
+    - name: "Post Resolution Hard trim"
+      type: "HardCutter"
+      config:
+        front_cut_rr: 0
+        back_cut_rr: 0
+  EOL
+  fi
+  
+  cat << EOL >> prelude_config.yaml
+    - name: "mask c"
+      type: "MaskEndC"
+      config:
+        num_bp_masked: 3
+        trim_trailing_N: True
+    - name: "compute MM tag"
+      type: "ComputeBasemodTag"
+      config:
+        store_epigenetic_seq: False
+        store_original_quality: False
+  EOL
+  
+  ls
+  
+  cat prelude_config.yaml
+  
+  
+  prelude -r1 CEG9330132-19-01_S12_L001_R1_001.fastq.gz -r2 CEG9330132-19-01_S12_L001_R2_001.fastq.gz -c prelude_config.yaml -p CEG9330132-19-01_L001_ -n 32
+  
+  ls ./CEG9330132-19-01
+  
+  mv ./CEG9330132-19-01/CEG9330132-19-01_L001_successful_RR.fq.gz .
+
+Command exit status:
+  -
+
+Command output:
+  (empty)
+
+Work dir:
+  /data/biomod/d5/0890f4b472f2a3d6b458503cc40ef1
+
+Container:
+  europe-docker.pkg.dev/cegx-releases/eu-prod/prelude:1.4.0
+
+Tip: you can replicate the issue by changing to the process work dir and entering the command `bash .command.run`
+Dec-16 23:10:02.202 [Task submitter] DEBUG nextflow.Session - Session aborted -- Cause: Process requirement exceeds available CPUs -- req: 32; avail: 2
+Dec-16 23:10:02.203 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Dec-16 23:10:02.353 [Task submitter] DEBUG nextflow.Session - The following nodes are still active:
+[process] resolve_align:FASTQC_RESOLVED
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] resolve_align:BWA_MEM2
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: bwa_ref
+  port 2: (cntrl) -     ; channel: $
+
+[process] resolve_align:SAMTOOLS_MERGE_LANES
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] resolve_align:PRESEQ
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: genome_bed
+  port 2: (value) bound ; channel: tag
+  port 3: (cntrl) -     ; channel: $
+
+[process] bamlet:BAMLET
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: genome_bed
+  port 2: (value) bound ; channel: short_ctrl_bed
+  port 3: (value) bound ; channel: long_ctrl_bed
+  port 4: (value) bound ; channel: primary_assembly_bed
+  port 5: (value) bound ; channel: targeted_panel_bed
+  port 6: (value) bound ; channel: blacklist_bed
+  port 7: (value) bound ; channel: unmapped_read_count
+  port 8: (cntrl) -     ; channel: $
+
+[process] bamlet:QUALIMAP_BAMQC
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] bam_stats_genome:TSS_BIAS
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: tss_bed
+  port 2: (value) bound ; channel: non_tss_bed
+  port 3: (cntrl) -     ; channel: $
+
+[process] bam_stats_genome:DEEPTOOLS_PLOTFINGERPRINT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] bam_stats_genome:PICARD_GCBIAS
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: ref_genome_gz
+  port 2: (value) bound ; channel: primary_assembly_bed
+  port 3: (cntrl) -     ; channel: $
+
+[process] bam_stats_long_ctrl:LONG_CTRL_GENETIC_ACCURACY
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: fasta_ref
+  port 2: (value) bound ; channel: contig_name
+  port 3: (value) bound ; channel: min_map_qual
+  port 4: (value) bound ; channel: min_base_qual
+  port 5: (value) bound ; channel: ref_base_metrics
+  port 6: (value) bound ; channel: base_call_metrics
+  port 7: (cntrl) -     ; channel: $
+
+[process] variant_calling:HAPLOTYPE_CALLER
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: ref_genome_gz
+  port 2: (value) bound ; channel: ref_genome_fai
+  port 3: (value) bound ; channel: ref_dict
+  port 4: (value) bound ; channel: ref_genome_bed
+  port 5: (value) bound ; channel: region
+  port 6: (value) bound ; channel: region_bed
+  port 7: (cntrl) -     ; channel: $
+
+[process] variant_calling:ASM
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: mode
+  port 2: (cntrl) -     ; channel: $
+
+[process] mbias:GENOME_MBIAS
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: contig
+  port 2: (cntrl) -     ; channel: $
+
+[process] epiquant_genome:EPIQUANT_BAM2ZARR
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_genome:MODALITY_EXPORT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_genome:JOIN_ZARR_STORES
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_short_ctrl:EPIQUANT_BAM2ZARR
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_short_ctrl:MODALITY_EXPORT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_short_ctrl:JOIN_ZARR_STORES
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_long_ctrl:EPIQUANT_BAM2ZARR
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_long_ctrl:MODALITY_EXPORT
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] epiquant_long_ctrl:JOIN_ZARR_STORES
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] summary:DQSPY
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: ssquant_ctrls
+  port 1: (value) bound ; channel: short_ctrls_truth_set
+  port 2: (value) bound ; channel: long_ctrls_truth_set
+  port 3: (cntrl) -     ; channel: $
+
+[process] summary:PIPELINE_REPORT
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: summary_files
+  port 1: (cntrl) -     ; channel: $
+
+[process] summary:MULTIQC
+  status=ACTIVE
+  port 0: (value) OPEN  ; channel: summary_files
+  port 1: (cntrl) -     ; channel: $
+
+Dec-16 23:10:02.363 [main] DEBUG nextflow.Session - Session await > all processes finished
+Dec-16 23:10:02.363 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Dec-16 23:10:02.394 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=1; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+Dec-16 23:10:02.569 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Dec-16 23:10:02.681 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

@@ -1,0 +1,16 @@
+cli:
+    max_concurrent_transfers: 6
+    max_retries: 3
+computing_platform:
+    container_engine: docker
+    error_strategy: fail_fast
+    images_registry_location: /data/biomod
+    nextflow_work_directory_location: /data/biomod/work
+    reference_files_location: /data/biomod
+    type: local
+pipelines:
+    duet:
+        version: 1.5.0
+telemetry:
+    share_events: true
+    share_metrics: true

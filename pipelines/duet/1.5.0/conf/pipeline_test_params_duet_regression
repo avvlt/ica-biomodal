@@ -1,0 +1,349 @@
+#!/usr/bin/env bash
+
+regression_test_output_bucket="gs://duet_regression-tests/nf-results"
+
+REG_1546_duet_modC_targeted_umi_aware(){
+
+  run_id="1546"
+  suffix="targeted-umi-aware"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : ""
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+umi                : true
+run_internal_analysis : true
+targeted : true
+target_panel : "twist_cancer"
+EOF
+}
+
+REG_1546_duet_modC_targeted_umi_unaware(){
+
+  run_id="1546"
+  suffix="targeted-umi-unaware"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : ""
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+umi                : false
+run_internal_analysis : true
+targeted : true
+target_panel : "twist_cancer"
+EOF
+}
+
+REG_1380_duet_modC_precision(){
+
+  run_id="1380"
+  suffix="precision_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "5L/*"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+EXT_1371_duet_modC_precision(){
+
+  run_id="1371"
+  suffix="precision_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "5L/*"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+EXT_1376_duet_modC_precision(){
+
+  run_id="1376"
+  suffix="precision_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "5L/*"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+REG_1744_duet_modC_fQC(){
+
+  run_id="1744"
+  suffix="fQC"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/*SJ01-C1752"
+mode            : "5bp"
+debug           : false
+use_preseq    : false
+chg_chh_contexts : true
+run_internal_analysis : false
+EOF
+}
+
+REG_1781_duet_evoc_precision_human(){
+
+  run_id="1781"
+  suffix="precision-human_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/Human/"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+REG_1781_duet_evoc_precision_mouse(){
+
+  run_id="1781"
+  suffix="precision-mouse_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/Mouse/"
+ref_genome : "GRCm38"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+REG_1781_duet_evoc_precision_GRCm38p6(){
+
+  run_id="1781"
+  suffix="precision-mouse-GRCm38p6_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/Mouse/"
+ref_genome : "GRCm38p6"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+REG_1784_duet_evoc_fQC(){
+
+  run_id="1784"
+  suffix="fQC"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/*AM01-C1872"
+mode            : "6bp"
+debug           : false
+use_preseq    : false
+chg_chh_contexts : true
+run_internal_analysis : false
+EOF
+}
+
+EXT_1485_duet_evoc_DI_evidence_500M_deep_human(){
+
+  run_id="1485"
+  suffix="deep-human"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "NA12878_downsampled_500M_reads_per_sample/*"
+mode            : "6bp"
+debug           : false
+use_preseq    : false
+run_internal_analysis : false
+compute_asm : true
+use_gvcf     :  true
+asm_min_reads : 1
+EOF
+}
+
+EXT_1485_duet_evoc_deep_mouse_E14_30X(){
+
+  run_id="1485"
+  suffix="deep-mouse-E14"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "Downsampled_30X_Mouse_E14/*"
+ref_genome : "GRCm38p6"
+mode            : "6bp"
+debug           : false
+use_preseq    : false
+run_internal_analysis : false
+EOF
+}
+
+EXT_1786_duet_evoc_precision_human(){
+  
+  run_id="1786"
+  suffix="precision-human_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/Human/"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+EXT_1786_duet_evoc_precision_mouse(){
+  run_id="1786"
+  suffix="precision-mouse_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/Mouse/"
+ref_genome : "GRCm38"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+EXT_1798_duet_evoc_precision_human(){
+
+  run_id="1798"
+  suffix="precision-human_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/Human/"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+EXT_1798_duet_evoc_precision_mouse(){
+  run_id="1798"
+  suffix="precision-mouse_$run_id"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$regression_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "fQC/Mouse/"
+ref_genome : "GRCm38"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+REG_chiron_evoC(){
+
+  run_id="chiron-6L"
+  suffix="chiron"
+  test="REGRESSION"
+  cat <<EOF
+
+run_name     : "$run_id"
+data_path     : "gs://cegx-runxyz"
+output_path   : "gs://duet_regression-tests/chiron/nf-results"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "chiron-regression/6L/"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+r1_adapter : "AATGAYGATGYGTTYGAGYATYGTYATT"
+r2_adapter:  "AATRACRATRCTCRAACRCATCRTCATT"
+prelude:
+  tdt_trim: true
+  r1_front_trim : 0
+  r2_front_trim : 0
+  mask_end_cs : 0
+methylated_lambda : false
+ctrls : "v25"
+EOF
+}

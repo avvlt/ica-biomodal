@@ -1,0 +1,73 @@
+#!/usr/bin/env bash
+
+demo_data_output_bucket="gs://duet_demo-data/nf-results"
+
+DEMO_duet_modc_GIAB_1B_deep(){
+
+  run_id="1532"
+  suffix="GIAB-1B"
+  test="DEMO"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$demo_data_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "downsampled_1B/*"
+mode            : "5bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+chg_chh_contexts : true
+compute_asm: true
+use_gvcf     :  true
+asm_min_reads : 6
+EOF
+}
+
+DEMO_duet_evoc_NA12878_1B_deep(){
+
+  run_id="1485"
+  suffix="NA12878-1B"
+  test="DEMO"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$demo_data_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "NA12878_downsampled_1B/*"
+mode            : "6bp"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+chg_chh_contexts : true
+compute_asm: true
+use_gvcf     :  true
+asm_min_reads : 6
+EOF
+}
+
+DEMO_duet_evoc_E14_1B_deep(){
+
+  run_id="1485"
+  suffix="E14-1B"
+  test="DEMO"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$demo_data_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "ES-E14_downsampled_1B/*"
+mode            : "6bp"
+ref_genome : "GRCm38p6"
+debug           : false
+run_internal_analysis : false
+use_preseq    : false
+chg_chh_contexts : true
+compute_asm: true
+use_gvcf     :  true
+asm_min_reads : 6
+EOF
+}

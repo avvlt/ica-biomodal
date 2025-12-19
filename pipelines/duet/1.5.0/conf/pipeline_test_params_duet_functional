@@ -1,0 +1,330 @@
+#!/usr/bin/env bash
+
+functional_test_output_bucket="gs://duet_functional-tests/nf-results"
+
+FUNC_XYZ_modC_external_mode(){
+
+  run_id="xyz"
+  suffix="modC_external_mode_somatic_calling"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : ""
+mode            : "5bp"
+call_somatic_variants : true
+EOF
+}
+
+FUNC_XYZ_evoC_external_mode(){
+
+  run_id="xyz"
+  suffix="evoC_external_mode_somatic_calling"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "6L/"
+mode            : "6bp"
+call_somatic_variants : true
+EOF
+}
+
+FUNC_XYZ_single_lane_modC_all_writers(){
+
+  run_id="xyz"
+  suffix="single_lane_all_writers"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : ""
+mode            : "5bp"
+debug           : true
+use_preseq    : true
+run_internal_analysis : true
+modality:
+  export:
+    bismark : true
+    bedgraph : true
+    bedmethyl : true
+    cxreport : true
+    quant : true
+EOF
+}
+
+FUNC_duet_evoC_all_writers(){
+
+  run_id="xyz"
+  suffix="evoC_all_writers"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "6L/"
+mode            : "6bp"
+debug           : true
+use_preseq    : true
+run_internal_analysis : true
+modality:
+  export:
+    bismark : true
+    bedgraph : true
+    bedmethyl : true
+    cxreport : true
+    quant : true
+EOF
+}
+
+FUNC_XYZ_lane_merged_ASM(){
+
+  run_id="xyz"
+  suffix="duet_modC_lane_merged_ASM"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "lane_merged/"
+lane_merged_inputs : true
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+compute_asm : true
+use_gvcf     :  true
+asm_min_reads : 1
+EOF
+}
+
+FUNC_duet_modc_mouse(){
+
+  run_id="1333"
+  suffix="mouse"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "5L-mouse/*ER01-A627-007"
+ref_genome : "GRCm38"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+
+FUNC_duet_evoc_dedup_by_contig_ASM(){
+
+  run_id="1784"
+  suffix="dedup_by_contig_ASM"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "fQC/*AM01-C1872-001"
+mode            : "6bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+dedup_by_contigs : true
+fragment_length_dedup : true
+compute_asm : true
+use_gvcf     :  true
+asm_min_reads : 1
+EOF
+}
+
+FUNC_duet_modc_asymmetric_reads(){
+
+  run_id="1470"
+  suffix="asymmetric_reads"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "5L/*CC01-C1008-004"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+couplet: 
+    asymmetric_fragmentomics_reads: true
+EOF
+
+}
+
+FUNC_duet_modc_PE111_CHG_CHH(){
+
+  run_id="1231"
+  suffix="PE111"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "*ML01-B393-001"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+chg_chh_contexts : true
+EOF
+}
+
+FUNC_duet_modc_PE251(){
+
+  run_id="1381"
+  suffix="PE251"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "*AT01-A673-008"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+EOF
+}
+
+FUNC_duet_modc_flexbar-hard-trim(){
+
+  run_id="1381"
+  suffix="PE251-hard-trim"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix    :   "*AT01-A673-008"
+mode            : "5bp"
+debug           : true
+use_preseq    : false
+run_internal_analysis : true
+flexbar_pre_trim_length : 151
+EOF
+}
+
+FUNC_XYZ_fragment_length_dedup(){
+
+  run_id="xyz"
+  suffix="single_lane_fragment_length_dedup"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : ""
+mode            : "5bp"
+fragment_length_dedup : true
+fragment_length_edit_dist : 1
+umi_tools_dedup : true
+EOF
+}
+
+FUNC_XYZ_evoC_fragment_length_dedup(){
+
+  run_id="xyz"
+  suffix="evoC_fragment_length_dedup"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "6L/"
+mode            : "6bp"
+fragment_length_dedup : true
+fragment_length_edit_dist : 1
+umi_tools_dedup : true
+EOF
+}
+
+FUNC_modC_Aviti(){
+
+  run_id="xyz"
+  suffix="modC_aviti"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "aviti/5L/"
+mode            : "5bp"
+prelude:
+  phred_binning_strategy: "element_aviti_4_bins"
+EOF
+}
+
+FUNC_evoC_Aviti(){
+
+  run_id="xyz"
+  suffix="evoC_aviti"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "aviti/6L/"
+mode            : "6bp"
+prelude:
+  phred_binning_strategy: "element_aviti_4_bins"
+EOF
+}
+
+FUNC_XYZ_modC_renamed_sequencer(){
+
+  run_id="xyz"
+  suffix="modC_renamed_sequencer"
+  test="FUNCTIONAL"
+  cat <<EOF
+
+run_name     : "CEGX_Run$run_id"
+data_path     : "gs://cegx-run$run_id"
+output_path   : "$functional_test_output_bucket"
+tag                : "${test}_${TAG}_$suffix"
+lib_prefix       : "local-instrument-id/"
+prelude:
+  instrument_override : "NOVASEQ1=A1"
+mode            : "5bp"
+EOF
+}
